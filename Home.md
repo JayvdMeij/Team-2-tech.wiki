@@ -1,7 +1,7 @@
 # Team 2 tech Wiki!
 
 ## **Potentiele ideeen:**
-Game Buddy
+Game Buddy<br>
 Hond wandelen matching
 
 ## **Gekozen idee:**
