@@ -3,9 +3,11 @@
 ## **Potentiele ideeen:**
 Game Buddy<br>
 Hond wandelen matching
+<br>
+Duurzame huisgenoot
 
 ## **Gekozen idee:**
-Duurzame huisgenoot.
+Duurzame huisgenoot
 
 ## **Doelgroep en wat willen ze:**
 Studenten 18–25
