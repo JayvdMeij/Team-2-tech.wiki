@@ -4,8 +4,16 @@
 
 
 ## **Gekozen idee:**
+Duurzame huisgenoot.
 
 ## **Doelgroep en wat willen ze:**
+Studenten 18–25
+
+Hebben weinig tijd
+Willen snelle matches
+Gebruiken vooral mobiel
+Verwachten simpele interface
+Haten lange formulieren
 
 ## **Job stories:**
 
@@ -26,5 +34,11 @@
 * Het systeem moet een matchscore berekenen.
 * Matches moeten opgeslagen worden in MongoDB.
 * Gebruiker moet matches kunnen sorteren op matchscore.
+
+### Technische Requirements:
+* Backend moet gebouwd zijn met NodeJS + Express.
+* Database moet MongoDB gebruiken.
+* Wachtwoorden moeten gehashed worden.
+* API-calls moeten asynchroon zijn (async/await).
 
 ## **Lofi wireframe:**
