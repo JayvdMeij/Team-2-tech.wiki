@@ -1,31 +1,30 @@
-Team 2 tech Wiki!
+# Team 2 tech Wiki!
 
-Potentiele ideeen:
+## **Potentiele ideeen:**
 
 
-Gekozen idee:
+## **Gekozen idee:**
 
-Doelgroep en wat willen ze:
+## **Doelgroep en wat willen ze:**
 
-Job stories:
+## **Job stories:**
 
-Gekozen stories:
+## **Gekozen stories:**
 
-Requirement list:
-* Functionele Requirements
+## **Requirement list:**
+
+### Functionele Requirements
 * Gebruiker moet een account kunnen aanmaken.
 * Gebruiker moet kunnen inloggen.
 * Gebruiker moet duurzame thema’s kunnen selecteren.
 * Gebruiker moet niveau kunnen kiezen.
 * Gebruiker moet kunnen filteren op:
-> Locatie
-> Thema
-1. Niveau
-
-
+-Locatie
+-Thema
+-Niveau
 
 * Het systeem moet een matchscore berekenen.
 * Matches moeten opgeslagen worden in MongoDB.
 * Gebruiker moet matches kunnen sorteren op matchscore.
 
-Lofi wireframe:
+## **Lofi wireframe:**
