@@ -1,7 +1,8 @@
 # Team 2 tech Wiki!
 
 ## **Potentiele ideeen:**
-
+Game Buddy
+Hond wandelen matching
 
 ## **Gekozen idee:**
 Duurzame huisgenoot.
