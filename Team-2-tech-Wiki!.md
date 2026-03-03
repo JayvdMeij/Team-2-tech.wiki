@@ -8,6 +8,8 @@ Duurzame huisgenoot
 
 ## **Gekozen idee:**
 Duurzame huisgenoot
+<br>
+**Update: Nieuw idee is de game buddy**
 
 ## **Doelgroep en wat willen ze:**
 Studenten 18–25
