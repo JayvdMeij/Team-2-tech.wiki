@@ -1,2 +1,1 @@
-# Persoonlijke wiki
-## Charlotte Moolenaar
+# Persoonlijke wiki: Charlotte Moolenaar
