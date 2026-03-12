@@ -1,4 +1,4 @@
-### Matching Website - Ontwerpproces en Documentatie
+### Matching Website Documentatie Ontwerpproces
 
 #### Concept
 De Matching Website is er om gamers met gelijke interesses eenvoudig met elkaar in contact te brengen. Het platform biedt gebruikers de mogelijkheid om profielen aan te maken en via gedetailleerde filters medespelers te vinden die hetzelfde spelen, dezelfde apparaten gebruiken, en op vergelijkbare tijden beschikbaar zijn. Het doel is om gamers te helpen nieuwe connecties te maken, zodat ze niet langer alleen hoeven te gamen.
