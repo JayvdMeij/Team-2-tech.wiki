@@ -46,7 +46,7 @@ Op hun profiel kunnen gebruikers hun games, vrienden en meest gespeelde games zi
 - **Backend Database**: Jay en Daniel
 - **Stylesheet**: Charlotte en Tess
 
-### Job Stories
+#### Job Stories
 1. Wanneer ik op zoek ben naar nieuwe mensen om te gamen, wil ik kunnen filteren op genre, apparaat, ervaring en beschikbaarheid, zodat ik de juiste mensen kan vinden die passen bij mijn speelschema en voorkeuren.
 2. Wanneer ik mijn profiel aan een andere gamer laat zien, wil ik dat mijn favoriete games, gamestatus en vriendenlijst zichtbaar zijn, zodat ik gemakkelijk mijn interesses en beschikbaarheid kan delen en snel in contact kan komen met andere gamers (matches).
 3. Als ik een match vind die aan mijn voorkeuren voldoet, wil ik gemakkelijk een verzoek naar diegene sturen, zodat ik snel kan beginnen met gamen of een gesprek kan starten om plannen te maken.
