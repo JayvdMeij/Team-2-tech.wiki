@@ -46,6 +46,9 @@ Op hun profiel kunnen gebruikers hun games, vrienden en meest gespeelde games zi
 - **Backend Database**: Jay en Daniel
 - **Stylesheet**: Charlotte en Tess
 
+<img width="720" alt="image" src="https://github.com/user-attachments/assets/e87e2fb9-ed79-4890-9967-94ce32424a11" />
+
+
 #### Job Stories
 1. Wanneer ik op zoek ben naar nieuwe mensen om te gamen, wil ik kunnen filteren op genre, apparaat, ervaring en beschikbaarheid, zodat ik de juiste mensen kan vinden die passen bij mijn speelschema en voorkeuren.
 2. Wanneer ik mijn profiel aan een andere gamer laat zien, wil ik dat mijn favoriete games, gamestatus en vriendenlijst zichtbaar zijn, zodat ik gemakkelijk mijn interesses en beschikbaarheid kan delen en snel in contact kan komen met andere gamers (matches).
@@ -59,4 +62,4 @@ Op hun profiel kunnen gebruikers hun games, vrienden en meest gespeelde games zi
 
 - layout gebaseerd op de me-fi prototype (Gemaakt door Charlotte)
 
-<img width="4939" alt="Me-Fi Prototype matching website Figma" src="https://github.com/user-attachments/assets/475796ba-f32d-47a6-938d-c546d35a1d02" />
+<img width="1920" alt="Me-Fi Prototype matching website Figma" src="https://github.com/user-attachments/assets/475796ba-f32d-47a6-938d-c546d35a1d02" />
