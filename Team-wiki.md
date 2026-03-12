@@ -1,88 +1,48 @@
-# Team 2 tech Wiki!
+### Matching Website - Ontwerpproces en Documentatie
 
-## **Potentiele ideeen:**
-Game Buddy<br>
-Hond wandelen matching
-<br>
-Duurzame huisgenoot
+#### Concept
+De Matching Website is er om gamers met gelijke interesses eenvoudig met elkaar in contact te brengen. Het platform biedt gebruikers de mogelijkheid om profielen aan te maken en via gedetailleerde filters medespelers te vinden die hetzelfde spelen, dezelfde apparaten gebruiken, en op vergelijkbare tijden beschikbaar zijn. Het doel is om gamers te helpen nieuwe connecties te maken, zodat ze niet langer alleen hoeven te gamen.
 
-## **Gekozen idee:**
-Duurzame huisgenoot
-<br>
-**Update: Nieuw idee is de game buddy**
+#### Werking
+Na registratie en inloggen kunnen gebruikers hun profiel opstellen, inclusief voorkeuren zoals leeftijd, geslacht, favoriete games, gebruikte apparaten (bijv. Nintendo Switch, pc, mobiel, Steamdeck) en ervaring per game. Via de zoekpagina kunnen ze andere gamers vinden door voorkeuren in te stellen, zoals gametype, platform, en online beschikbaarheid.
 
-## **Doelgroep en wat willen ze:**
-Studenten 18–25
+#### Filters en Zoekopties
+De website heeft de volgende filtermogelijkheden om relevante matches te vinden:
+- Leeftijd en geslacht
+- Beschikbaarheid (dagen/tijden)
+- Online/offline status
+- Game genre (actie, avontuur, RPG, etc.)
+- Gebruikte apparaten (Nintendo Switch, pc, mobiel, Steamdeck)
+- Jaren ervaring per game
+- Discord of Steam profiel
 
-* Hebben weinig tijd
-* Willen snelle matches
-* Gebruiken vooral mobiel
-* Verwachten simpele interface
-* Haten lange formulieren
+#### Profielpagina en Functionaliteiten
+Op hun profiel kunnen gebruikers hun games, vrienden en meest gespeelde games zien. Ook wordt de game die op dat moment gespeeld wordt weergegeven, evenals de beschikbaarheid van de gebruiker. Dit maakt het mogelijk snel een actieve gamer te vinden die direct beschikbaar is voor een game.
 
-## **Job stories:**
-### Profiel en registratie:
-* Wanneer ik een account aanmaak, wil ik duurzame thema’s selecteren die mij interesseren, zodat ik gematcht kan worden met gelijkgestemde mensen.
+#### Tech en Back-End
+- **Frontend**: HTML, CSS, JavaScript
+- **Backend**: Node.js, MongoDB voor gebruikersdata
+- **API's**:
+  - **Rawg API**: Levert gedetailleerde game-informatie, zoals genres en platformen, voor een dynamische gebruikerservaring.
+  - **Discord API**: Integreert Discord voor eenvoudig contact en gebruikersinteractie met profielfoto's en namen. (Nog niet bevestigd)
 
-* Wanneer ik mij registreer, wil ik mijn ervaringsniveau aangeven (beginner/gevorderd), zodat ik iemand kan vinden met een vergelijkbaar of aanvullend niveau.
+#### Gebruikersflow
+1. **Startpagina**: Introductie van de website en uitleg over het gebruik.
+2. **Inloggen / Registreren**: Gebruikers kunnen voorkeuren invullen die de gebruikerservaring personaliseren. Optioneel kan dit proces worden overgeslagen voor een snellere registratie.
+3. **Laadscherm**: Na inloggen wordt automatisch een match gevonden op basis van voorkeuren, zodat de gebruiker snel kan beginnen.
+4. **Matching**: Gebruikers kunnen matches zoeken door filters en voorkeuren toe te passen. Bij een match kunnen gebruikers verzoeken sturen.
+5. **Profiel**: Gebruikers kunnen hun profiel bewerken, voorkeuren aanpassen en hun gegevens bijwerken na een match.
+6. **Vriendenlijst**: Gebruikers hebben toegang tot een overzicht van hun vrienden, dat eenvoudig kan worden uitgeklapt voor efficiënte connectiebeheer.
 
-* Wanneer ik inlog, wil ik mijn eerdere matches kunnen zien, zodat ik gemakkelijk opnieuw contact met hen kan opnemen.
+#### Functionaliteiten en Toewijzing
+- **Login / Registreren / Voorkeuren**: Tess
+- **Verzoeken naar andere gebruikers + meldingen**: Jay
+- **Gebruikersdashboard / Profiel**: Daniel
+- **Matchmaking / ListJS**: Charlotte
 
-### Matching:
-* Wanneer ik een buddy zoek, wil ik een matchpercentage zien, zodat ik snel kan begrijpen hoe goed we bij elkaar passen.
+#### Organisatie en Beheer
+- **Backend Database**: Jay en Daniel
+- **Stylesheet**: Charlotte en Tess
 
-* Wanneer ik het profiel van iemand bekijk, wil ik onze gedeelde interesses gemarkeerd zien, zodat ik begrijp waarom we een match zijn.
-
-* Wanneer ik me ongemotiveerd voel, wil ik iemand vinden die mijn doel al heeft bereikt, zodat ik van die persoon kan leren.
-
-### Filteren:
-* Wanneer ik een buddy zoek, wil ik kunnen filteren op locatie, zodat ik iemand in de buurt kan ontmoeten.
-
-* Wanneer ik mogelijke matches bekijk, wil ik kunnen filteren op duurzaam thema, zodat ik relevante mensen kan vinden.
-
-* Wanneer ik meerdere matches zie, wil ik ze kunnen sorteren op hoogste matchpercentage, zodat ik snel de beste match kan vinden.
-
-### Motivatie en doelen:
-* Wanneer ik een duurzaamheidsdoel instel, wil ik mijn voortgang kunnen bijhouden, zodat ik gemotiveerd blijf.
-
-* Wanneer ik een doel heb behaald, wil ik mijn profiel kunnen bijwerken, zodat ik mijn prestaties kan laten zien.
-
-* Wanneer ik mijn dashboard bekijk, wil ik kunnen zien hoeveel gedeelde doelen ik heb met mijn buddy, zodat ik me meer verbonden voel.
-
-### Veiligheid en data
-* Wanneer ik een account aanmaak, wil ik weten dat mijn gegevens veilig worden opgeslagen, zodat ik het platform kan vertrouwen.
-
-* Wanneer ik uitlog, wil ik dat mijn sessie veilig wordt afgesloten, zodat ik ongeautoriseerde toegang kan voorkomen.
-
-* Wanneer ik mijn account verwijder, wil ik dat al mijn persoonlijke gegevens worden verwijderd, zodat ik controle heb over mijn privacy.
-
-## **Gekozen stories:**
-* Wanneer ik een account aanmaak, wil ik duurzame thema’s selecteren die mij interesseren, zodat ik gematcht kan worden met mensen met dezelfde doelen.
-
-* Wanneer ik het profiel van iemand bekijk, wil ik onze gedeelde interesses gemarkeerd zien, zodat ik begrijp waarom we een match zijn.
-
-* Wanneer ik een buddy zoek, wil ik kunnen filteren op locatie, zodat ik iemand in de buurt kan ontmoeten.
-
-* Wanneer ik een doel heb behaald, wil ik mijn profiel kunnen bijwerken, zodat ik mijn prestaties kan laten zien.
-
-* Wanneer ik een account aanmaak, wil ik weten dat mijn gegevens veilig worden opgeslagen, zodat ik het platform kan vertrouwen.
-
-
-## **Requirement list:**
-### Functionele Requirements
-* Gebruiker moet een account kunnen aanmaken.
-* Gebruiker moet kunnen inloggen.
-* Gebruiker moet duurzame thema’s kunnen selecteren.
-* Matches moeten opgeslagen worden in MongoDB.
-* Gebruiker moet kunnen filteren op:
--Locatie
--Thema
-
-
-### Technische Requirements:
-* Backend moet gebouwd zijn met NodeJS + Express.
-* Database moet MongoDB gebruiken.
-* Wachtwoorden moeten gehashed worden.
-* API-calls moeten asynchroon zijn (async/await).
-
-## **Lofi wireframe:**
+#### Moodboard en Layout
+- **Inspiratie**: Website-layout gebaseerd op me-fi stijl.
