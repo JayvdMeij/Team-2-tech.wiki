@@ -57,6 +57,6 @@ Op hun profiel kunnen gebruikers hun games, vrienden en meest gespeelde games zi
 
 ![Matching - Project Tech 26 - Inspiratie (1)](https://github.com/user-attachments/assets/376cc5a8-8a8c-41f3-af92-6cfef659d2ad)
 
--layout gebaseerd op de me-fi prototype (Gemaakt door Charlotte)
+- layout gebaseerd op de me-fi prototype (Gemaakt door Charlotte)
 
 <img width="4939" alt="Me-Fi Prototype matching website Figma" src="https://github.com/user-attachments/assets/475796ba-f32d-47a6-938d-c546d35a1d02" />
