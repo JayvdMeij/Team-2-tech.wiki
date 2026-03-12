@@ -63,3 +63,9 @@ Op hun profiel kunnen gebruikers hun games, vrienden en meest gespeelde games zi
 - layout gebaseerd op de me-fi prototype (Gemaakt door Charlotte)
 
 <img width="1920" alt="Me-Fi Prototype matching website Figma" src="https://github.com/user-attachments/assets/475796ba-f32d-47a6-938d-c546d35a1d02" />
+
+#### Codestandaarden
+
+#### Stylesheet standaarden
+
+#### Github Regie
