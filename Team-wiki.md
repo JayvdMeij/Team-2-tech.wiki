@@ -34,6 +34,8 @@ Op hun profiel kunnen gebruikers hun games, vrienden en meest gespeelde games zi
 5. **Profiel**: Gebruikers kunnen hun profiel bewerken, voorkeuren aanpassen en hun gegevens bijwerken na een match.
 6. **Vriendenlijst**: Gebruikers hebben toegang tot een overzicht van hun vrienden, dat eenvoudig kan worden uitgeklapt voor efficiënte connectiebeheer.
 
+<img width="400" alt="flow-paginas" src="https://github.com/user-attachments/assets/b1650354-8ff3-490d-8994-3a2efc7692b5" />
+
 #### Functionaliteiten en Toewijzing
 - **Login / Registreren / Voorkeuren**: Tess
 - **Verzoeken naar andere gebruikers + meldingen**: Jay
@@ -43,6 +45,12 @@ Op hun profiel kunnen gebruikers hun games, vrienden en meest gespeelde games zi
 #### Organisatie en Beheer
 - **Backend Database**: Jay en Daniel
 - **Stylesheet**: Charlotte en Tess
+
+### Job Stories
+1. Wanneer ik op zoek ben naar nieuwe mensen om te gamen, wil ik kunnen filteren op genre, apparaat, ervaring en beschikbaarheid, zodat ik de juiste mensen kan vinden die passen bij mijn speelschema en voorkeuren.
+2. Wanneer ik mijn profiel aan een andere gamer laat zien, wil ik dat mijn favoriete games, gamestatus en vriendenlijst zichtbaar zijn, zodat ik gemakkelijk mijn interesses en beschikbaarheid kan delen en snel in contact kan komen met andere gamers (matches).
+3. Als ik een match vind die aan mijn voorkeuren voldoet, wil ik gemakkelijk een verzoek naar diegene sturen, zodat ik snel kan beginnen met gamen of een gesprek kan starten om plannen te maken.
+4. Als ik contact heb met meerdere gamers, wil ik een overzicht van mijn vriendenlijst kunnen bekijken, zodat ik mijn vrienden makkelijk een overzicht kan houden en snel de actieve gamesessies zie.
 
 #### Moodboard en Layout (Tess en Charlotte)
 - **Inspiratie**: Website
