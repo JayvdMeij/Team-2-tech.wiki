@@ -3,17 +3,17 @@
 #### Concept
 De Matching Website is er om gamers met gelijke interesses eenvoudig met elkaar in contact te brengen. Het platform biedt gebruikers de mogelijkheid om profielen aan te maken en via gedetailleerde filters medespelers te vinden die hetzelfde spelen, dezelfde apparaten gebruiken, en op vergelijkbare tijden beschikbaar zijn. Het doel is om gamers te helpen nieuwe connecties te maken, zodat ze niet langer alleen hoeven te gamen.
 
-#### Werking
+#### Werking van de Website
 Na registratie en inloggen kunnen gebruikers hun profiel opstellen, inclusief voorkeuren zoals leeftijd, geslacht, favoriete games, gebruikte apparaten (bijv. Nintendo Switch, pc, mobiel, Steamdeck) en ervaring per game. Via de zoekpagina kunnen ze andere gamers vinden door voorkeuren in te stellen, zoals gametype, platform, en online beschikbaarheid.
 
-#### Filters en Zoekopties
+#### Filters en Zoekopties (ListJS)
 De website heeft de volgende filtermogelijkheden om relevante matches te vinden:
 - Leeftijd en geslacht
 - Beschikbaarheid (dagen/tijden)
 - Online/offline status
 - Game genre (actie, avontuur, RPG, etc.)
 - Gebruikte apparaten (Nintendo Switch, pc, mobiel, Steamdeck)
-- Jaren ervaring per game
+- Ervaring per game
 - Discord of Steam profiel
 
 #### Profielpagina en Functionaliteiten
@@ -23,8 +23,8 @@ Op hun profiel kunnen gebruikers hun games, vrienden en meest gespeelde games zi
 - **Frontend**: HTML, CSS, JavaScript
 - **Backend**: Node.js, MongoDB voor gebruikersdata
 - **API's**:
-  - **Rawg API**: Levert gedetailleerde game-informatie, zoals genres en platformen, voor een dynamische gebruikerservaring.
-  - **Discord API**: Integreert Discord voor eenvoudig contact en gebruikersinteractie met profielfoto's en namen. (Nog niet bevestigd)
+  - **Rawg API**: Levert game-informatie, zoals genres en platformen, voor een dynamische gebruikerservaring.
+  - **Discord API**: Integreert Discord voor eenvoudig contact en gebruikersinteractie met profielfoto's en namen. (We zitten deze API nog te onderzoeken)
 
 #### Gebruikersflow
 1. **Startpagina**: Introductie van de website en uitleg over het gebruik.
@@ -44,5 +44,11 @@ Op hun profiel kunnen gebruikers hun games, vrienden en meest gespeelde games zi
 - **Backend Database**: Jay en Daniel
 - **Stylesheet**: Charlotte en Tess
 
-#### Moodboard en Layout
-- **Inspiratie**: Website-layout gebaseerd op me-fi stijl.
+#### Moodboard en Layout (Tess en Charlotte)
+- **Inspiratie**: Website
+
+![Matching - Project Tech 26 - Inspiratie (1)](https://github.com/user-attachments/assets/376cc5a8-8a8c-41f3-af92-6cfef659d2ad)
+
+-layout gebaseerd op de me-fi prototype (Gemaakt door Charlotte)
+
+<img width="4939" alt="Me-Fi Prototype matching website Figma" src="https://github.com/user-attachments/assets/475796ba-f32d-47a6-938d-c546d35a1d02" />
