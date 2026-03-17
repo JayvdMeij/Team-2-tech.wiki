@@ -2,7 +2,7 @@
 
 ## Taak in team
 
-## Eigen bijdrage
+## Ontwerpproces
 ### Welk onderdeel
 ### Pagina + ontwerpen
 ### Onderzoek + ontwerpkeuzes
