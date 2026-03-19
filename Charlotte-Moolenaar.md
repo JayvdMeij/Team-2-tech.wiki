@@ -10,9 +10,6 @@ De competenties zijn bewust in de taken zelf verwerkt. Dit benadrukt hoe onderzo
 
 ***
 
-
-# Week 1
-
 ## Taak 1 – Opzetten van de planning (Trello x Github)
 
 Aan het begin van het project heb ik me gericht op het opstellen van een duidelijk en praktisch schema. Ik heb onderzocht hoe we Trello het beste konden inzetten als projectmanagementtool. Daarbij heb ik verschillende werkwijzen bekeken, zoals een volledig opzet en het gebruik van github om processen te automatiseren of te structureren.
