@@ -22,6 +22,9 @@ Ik heb het team ook laten zien hoe Trello werkt. Ik heb een korte uitleg gegeven
 
 <img height="480" alt="trello-board" src="https://github.com/user-attachments/assets/557aaf31-a318-4831-927b-ea0f65e40b6c" />
 
+<img height="480" alt="github-trello-overzetten" src="https://github.com/user-attachments/assets/46acd353-c30f-4599-aae3-06e3ff2d3edc" />
+
+
 ## Taak 2 – Structuur en communicatie (wekelijkse meetings en wiki)
 
 Om ervoor te zorgen dat onze samenwerking soepel verloopt, heb ik een vaste structuur voor onze communicatie opgezet. We hebben afgesproken om elke maandag een meeting te houden om de week goed te beginnen. Tijdens deze meeting bespreken we de voortgang, verdelen we nieuwe taken en delen we inzichten of eventuele problemen die we zijn tegengekomen.
