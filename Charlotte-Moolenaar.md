@@ -5,7 +5,7 @@
 ## Inleiding  
 In deze wiki leg ik mijn projectproces vast aan de hand van de taken die ik heb uitgevoerd. Voor elke taak beschrijf ik wat ik heb gedaan, welke beslissingen ik heb genomen en wat het resultaat was. Op deze manier laat ik zien hoe mijn werk zich gedurende het project ontwikkelt en hoe ik mijn beslissingen onderbouw met onderzoek en praktische toepassing.  
 
-De competenties zijn bewust in de taken zelf verwerkt. Dit benadrukt hoe onderzoek, conceptontwikkeling, implementatie, evaluatie en samenwerking voortdurend samenkomen binnen mijn proces en bijdragen aan het eindproduct.
+De competenties zijn in de taken zelf verwerkt. Dit laat zien hoe onderzoek, conceptontwikkeling, implementatie, evaluatie en samenwerking samenkomen binnen mijn proces en bijdragen aan het eindproduct (matching website).
 
 
 ***
