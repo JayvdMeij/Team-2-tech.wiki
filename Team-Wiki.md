@@ -67,5 +67,25 @@ Op hun profiel kunnen gebruikers hun games, vrienden en meest gespeelde games zi
 #### Codestandaarden
 
 #### Stylesheet standaarden
+- Groepeer styles per pagina/component
+- Gebruik duidelijke comments
+- Gebruik classes (geen tags)
+- Houd styles gegroepeerd en logisch
+- Werk van layout → details
+- Gebruik duidelijke naming (consistent)
+- Vermijd duplicatie en inline styles
+- Gebruik nesting (SCSS-stijl) voor structuur
+
+<img height="480" alt="css_nesting" src="https://github.com/user-attachments/assets/d9485c2d-6404-408b-b12d-ac34551fc018" />
 
 #### Github Regie
+- Werk in eigen branch (naam/feature)
+- Commits: type(scope): beschrijving (bv. feat(frontend): add login)
+- Houd commits klein en duidelijk
+- Maak altijd een Pull Request voor een merge!!
+- Pull Request = wat / waarom / waar op letten
+- Test alles voor een Pull Request
+- Minimaal 1 review nodig (Gebruik `assigns` als je een specifieke persoon nodig hebt)
+- Geen vage commit messages
+- Laat altijd een korte comment achter bij goedkeuring
+- Benoem wat je hebt gecontroleerd 
