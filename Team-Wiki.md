@@ -64,11 +64,11 @@ Op hun profiel kunnen gebruikers hun games, vrienden en meest gespeelde games zi
 
 <img width="1920" alt="Me-Fi Prototype matching website Figma" src="https://github.com/user-attachments/assets/475796ba-f32d-47a6-938d-c546d35a1d02" />
 
-### Standaarden
+#### Standaarden
 
-##### Codestandaarden
+###### Codestandaarden
 
-##### Stylesheet standaarden
+###### Stylesheet standaarden
 - Groepeer styles per pagina/component
 - Gebruik duidelijke comments
 - Gebruik classes (geen tags)
@@ -79,7 +79,7 @@ Op hun profiel kunnen gebruikers hun games, vrienden en meest gespeelde games zi
 
 <img height="480" alt="css nesting bron" src="https://github.com/user-attachments/assets/d9485c2d-6404-408b-b12d-ac34551fc018" />
 
-##### Github Standaarden
+###### Github Standaarden
 - Werk in eigen branch (naam/feature)
 - Commits: type(scope): beschrijving (bv. feat(frontend): add login)
 - Houd commits klein en duidelijk
