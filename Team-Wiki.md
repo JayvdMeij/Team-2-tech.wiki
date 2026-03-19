@@ -77,7 +77,7 @@ Op hun profiel kunnen gebruikers hun games, vrienden en meest gespeelde games zi
 
 <img height="480" alt="css nesting bron" src="https://github.com/user-attachments/assets/d9485c2d-6404-408b-b12d-ac34551fc018" />
 
-#### Github Regie
+#### Github Standaarden
 - Werk in eigen branch (naam/feature)
 - Commits: type(scope): beschrijving (bv. feat(frontend): add login)
 - Houd commits klein en duidelijk
