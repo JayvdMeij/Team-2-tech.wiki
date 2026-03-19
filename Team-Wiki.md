@@ -1,12 +1,12 @@
-### Matching Website Documentatie Ontwerpproces
+# Matching Website Documentatie Ontwerpproces
 
-#### Concept
+## Concept
 De Matching Website is er om gamers met gelijke interesses eenvoudig met elkaar in contact te brengen. Het platform biedt gebruikers de mogelijkheid om profielen aan te maken en via gedetailleerde filters medespelers te vinden die hetzelfde spelen, dezelfde apparaten gebruiken, en op vergelijkbare tijden beschikbaar zijn. Het doel is om gamers te helpen nieuwe connecties te maken, zodat ze niet langer alleen hoeven te gamen.
 
-#### Werking van de Website
+## Werking van de Website
 Na registratie en inloggen kunnen gebruikers hun profiel opstellen, inclusief voorkeuren zoals leeftijd, geslacht, favoriete games, gebruikte apparaten (bijv. Nintendo Switch, pc, mobiel, Steamdeck) en ervaring per game. Via de zoekpagina kunnen ze andere gamers vinden door voorkeuren in te stellen, zoals gametype, platform, en online beschikbaarheid.
 
-#### Filters en Zoekopties (ListJS)
+## Filters en Zoekopties (ListJS)
 De website heeft de volgende filtermogelijkheden om relevante matches te vinden:
 - Leeftijd en geslacht
 - Beschikbaarheid (dagen/tijden)
@@ -16,17 +16,17 @@ De website heeft de volgende filtermogelijkheden om relevante matches te vinden:
 - Ervaring per game
 - Discord of Steam profiel
 
-#### Profielpagina en Functionaliteiten
+## Profielpagina en Functionaliteiten
 Op hun profiel kunnen gebruikers hun games, vrienden en meest gespeelde games zien. Ook wordt de game die op dat moment gespeeld wordt weergegeven, evenals de beschikbaarheid van de gebruiker. Dit maakt het mogelijk snel een actieve gamer te vinden die direct beschikbaar is voor een game.
 
-#### Tech en Back-End
+## Tech en Back-End
 - **Frontend**: HTML, CSS, JavaScript
 - **Backend**: Node.js, MongoDB voor gebruikersdata
 - **API's**:
   - **Rawg API**: Levert game-informatie, zoals genres en platformen, voor een dynamische gebruikerservaring.
   - **Discord API**: Integreert Discord voor eenvoudig contact en gebruikersinteractie met profielfoto's en namen. (We zitten deze API nog te onderzoeken)
 
-#### Gebruikersflow
+## Gebruikersflow
 1. **Startpagina**: Introductie van de website en uitleg over het gebruik.
 2. **Inloggen / Registreren**: Gebruikers kunnen voorkeuren invullen die de gebruikerservaring personaliseren. Optioneel kan dit proces worden overgeslagen voor een snellere registratie.
 3. **Laadscherm**: Na inloggen wordt automatisch een match gevonden op basis van voorkeuren, zodat de gebruiker snel kan beginnen.
@@ -36,26 +36,26 @@ Op hun profiel kunnen gebruikers hun games, vrienden en meest gespeelde games zi
 
 <img width="400" alt="flow-paginas" src="https://github.com/user-attachments/assets/b1650354-8ff3-490d-8994-3a2efc7692b5" />
 
-#### Functionaliteiten en Toewijzing
+## Functionaliteiten en Toewijzing
 - **Login / Registreren / Voorkeuren**: Tess
 - **Verzoeken naar andere gebruikers + meldingen**: Jay
 - **Gebruikersdashboard / Profiel**: Daniel
 - **Matchmaking / ListJS**: Charlotte
 
-#### Organisatie en Beheer
+## Organisatie en Beheer
 - **Backend Database**: Jay en Daniel
 - **Stylesheet**: Charlotte en Tess
 
 <img width="720" alt="image" src="https://github.com/user-attachments/assets/e87e2fb9-ed79-4890-9967-94ce32424a11" />
 <br>Trello Board: https://trello.com/invite/b/69a6c2e4801bbab646fc731a/ATTIa6e038c3463435151995a53035dec335C72432E8/groep-2-project-tech
 
-#### Job Stories
+## Job Stories
 1. Wanneer ik op zoek ben naar nieuwe mensen om te gamen, wil ik kunnen filteren op genre, apparaat, ervaring en beschikbaarheid, zodat ik de juiste mensen kan vinden die passen bij mijn speelschema en voorkeuren.
 2. Wanneer ik mijn profiel aan een andere gamer laat zien, wil ik dat mijn favoriete games, gamestatus en vriendenlijst zichtbaar zijn, zodat ik gemakkelijk mijn interesses en beschikbaarheid kan delen en snel in contact kan komen met andere gamers (matches).
 3. Als ik een match vind die aan mijn voorkeuren voldoet, wil ik gemakkelijk een verzoek naar diegene sturen, zodat ik snel kan beginnen met gamen of een gesprek kan starten om plannen te maken.
 4. Als ik contact heb met meerdere gamers, wil ik een overzicht van mijn vriendenlijst kunnen bekijken, zodat ik mijn vrienden makkelijk een overzicht kan houden en snel de actieve gamesessies zie.
 
-#### Moodboard en Layout (Tess en Charlotte)
+## Moodboard en Layout (Tess en Charlotte)
 - **Inspiratie**: Website
 
 ![Matching - Project Tech 26 - Inspiratie (1)](https://github.com/user-attachments/assets/376cc5a8-8a8c-41f3-af92-6cfef659d2ad)
@@ -64,11 +64,11 @@ Op hun profiel kunnen gebruikers hun games, vrienden en meest gespeelde games zi
 
 <img width="1920" alt="Me-Fi Prototype matching website Figma" src="https://github.com/user-attachments/assets/475796ba-f32d-47a6-938d-c546d35a1d02" />
 
-#### Standaarden
+## Standaarden
 
-###### Codestandaarden
+### Codestandaarden
 
-###### Stylesheet standaarden
+### Stylesheet standaarden
 - Groepeer styles per pagina/component
 - Gebruik duidelijke comments
 - Gebruik classes (geen tags)
@@ -79,7 +79,7 @@ Op hun profiel kunnen gebruikers hun games, vrienden en meest gespeelde games zi
 
 <img height="480" alt="css nesting bron" src="https://github.com/user-attachments/assets/d9485c2d-6404-408b-b12d-ac34551fc018" />
 
-###### Github Standaarden
+### Github Standaarden
 - Werk in eigen branch (naam/feature)
 - Commits: type(scope): beschrijving (bv. feat(frontend): add login)
 - Houd commits klein en duidelijk
