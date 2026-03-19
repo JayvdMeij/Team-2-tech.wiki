@@ -3,6 +3,7 @@
 ***
 
 ## Frontend en ontwerpen
+Voor ons project heb ik een deel van de home pagina gemaakt, en het login en registratie formulier. Hiervoor heb ik multer, bcrypt en mongodb gebruikt.
 
 ***
 
@@ -18,8 +19,11 @@ Bij het maken van een login/registratie pagina komt natuurlijk veel kijken, denk
 <img width="659" height="62" alt="image" src="https://github.com/user-attachments/assets/610e7fad-f2ee-4f2b-8f76-a6a2c3edfe35" /> <br>
 
 ### MongoDB
-Met MongoDB heb ik veel ruzie gehad maar gelukkig zijn we eruit gekomen. Ik had namelijk eerst alle registraties laten opslaan in een lokale server in MongoDB compass waardoor niemand in mijn groepje erbij kon. Dus toen moest ik uitvogelen hoe ik dit kon oplossen. Want we willen het uiteindelijk in een cluster op kunnen slaan in MongoDB Atlas
-### Pagina + ontwerpen
+Met MongoDB heb ik veel ruzie gehad maar gelukkig zijn we eruit gekomen. Ik had namelijk eerst alle registraties laten opslaan in een lokale server in MongoDB compass waardoor niemand in mijn groepje erbij kon. Dus toen moest ik uitvogelen hoe ik dit kon oplossen. Want we willen het uiteindelijk in een cluster op kunnen slaan in MongoDB Atlas. Zo heb ik veel lopen knoeien met servers, linkjes, MongoDB for VSCode en na een paar uurtjes kwam ik er eindelijk uit met behulp van Daniël en wat youtube video's. Waardoor mijn hele team nu vanaf hun eigen computer accounts aan kan maken op hun lokale server, die de registraties doorstuurt naar de cluster! Dus dat was erg fijn toen dat eindelijk was opgelost en achteraf ook erg simpel. Ik heb in MongoDB eerst een cluster aangemaakt, deze heb ik GameMatch genoemd, vervolgens heb ik op connect > MongoDB for VS code gedrukt, de connection string gekopiëerd en geplakt in VS Code in het .env bestand achter MONGO_URI, en toen werkte het! Hierna heb ik mijn hele team toegevoegd als Admin van de cluster en hun persoonlijke connection strings gemaakt en opgestuurd. Deze moesten ze alleen nog in hun eigen .env bestand zetten samen met de DB_NAME, zodat de data naar de juiste database word gestuurd. <br>
+<img width="625" height="498" alt="image" src="https://github.com/user-attachments/assets/e8eff99c-27ac-443f-8c0f-4b3b7f2e461a" /> <br>
+
+### Multer
+Tijdens het login en registratie proces is het natuurlijk wel leuk voor de gebruiker om een profielfoto toe te kunnen voegen. Hiervoor heb ik na advies van Jay Multer voor gebruikt, hier hebben we ook lessen over gehad. Met Multer kunnen gebruikers via het registratie formulier afbeeldingen uplaoden waarna deze lokaal worden opgeslagen.
 ### Onderzoek + ontwerpkeuzes
 
 ***
@@ -30,4 +34,4 @@ Met MongoDB heb ik veel ruzie gehad maar gelukkig zijn we eruit gekomen. Ik had 
 **Wat kon er beter?**<br>
 **Waar ben je trots op?**<br>
 **Hoe heb je problemen opgelost?**
-Voor ons project heb ik het login en registratie formulier gemaakt, hiervoor heb ik multer, bcrypt en mongodb compass gebruikt.
+Voor ons project heb ik het login en registratie formulier gemaakt, hiervoor heb ik multer, bcrypt en mongodb gebruikt.
