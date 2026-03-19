@@ -10,6 +10,8 @@
 ### Opzetten site (Express + EJS)
 ### Verzoeken naar andere gebruikers + meldingen (Requests)
 ### Job stories opzetten
+### Begin maken van Read.me
+### Project planning Trello/git projects
 
 ***
 
