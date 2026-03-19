@@ -7,7 +7,7 @@
 ***
 
 ## Ontwerpproces
-### Welk onderdeel
+### Verzoeken naar andere gebruikers + meldingen (Requests)
 ### Pagina + ontwerpen
 ### Onderzoek + ontwerpkeuzes
 
