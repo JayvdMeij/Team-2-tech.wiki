@@ -1,10 +1,7 @@
-# Wiki Reflectie Daniël
-Week 5 reflectie: Ik moet niet met te veel pagina's tegelijkertijd bezig zijn, dit heeft voor te veel vertraging gezorgd en dit moet ik nu in het weekend inhalen.
-
 
 
 ***
-# Wiki Voortgang project Daniël
+# Wiki Voortgang project
 ### Week 4 Voortgang na het maken van de groepjes en concept fase.
 Ik ben begonnen met het maken van een gebruikersprofiel in mijn eigen vsc bestand. 
 Tot nu toe heb ik het inloggen simpel in elkaar gezet en ben ik nog bezig met de gegevens te wijzigen in de database.
@@ -17,4 +14,13 @@ Ook had ik nog extra wijzigingen pagina's toegevoegd. Ik heb een profiel wijzigi
 
 
 ***
-# Wiki Bronnen Daniël
+# Wiki Reflectie Week 5
+Wat vond je lastig? Ik had problemen met het focussen op 1 onderwerp. Hierdoor ging alles een klein stukje elke keer vooruit en maakte ik niet de optimale voortgang.
+
+Wat ging er goed? Multer werkte bijna nu en ik had het voor elkaar gekregen om een backup afbeelding toe te voegen. De data werd ook opgeslagen en de wijzigingen werden in met 
+Wat kon er beter?
+Waar ben je trots op?
+Hoe heb je problemen opgelost?
+
+***
+# Wiki Bronnen
