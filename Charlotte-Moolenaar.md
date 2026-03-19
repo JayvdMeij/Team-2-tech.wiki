@@ -18,9 +18,9 @@ Op basis van dit onderzoek heb ik gekozen voor een overzichtelijke structuur, wa
 
 Ik heb het team ook laten zien hoe Trello werkt. Ik heb een korte uitleg gegeven en samen hebben we afgesproken hoe we taken moeten formuleren, wie waarvoor verantwoordelijk is en hoe we de status van taken bijhouden. Door deze richtlijnen van tevoren vast te leggen, hebben we een consistente werkwijze opgezet.
 
-Het resultaat is een overzichtelijk Trello-bord dat als centraal planningstool voor het project dient. Dit zorgt voor duidelijkheid, betere samenwerking en een gestructureerde aanpak gedurende het project.
+**Bewijs:** 
 
-**Bewijs:**
+<img height="480" alt="trello-board" src="https://github.com/user-attachments/assets/557aaf31-a318-4831-927b-ea0f65e40b6c" />
 
 ## Taak 2 – Structuur en communicatie (wekelijkse meetings en wiki)
 
