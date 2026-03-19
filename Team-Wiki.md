@@ -71,12 +71,11 @@ Op hun profiel kunnen gebruikers hun games, vrienden en meest gespeelde games zi
 - Gebruik duidelijke comments
 - Gebruik classes (geen tags)
 - Houd styles gegroepeerd en logisch
-- Werk van layout → details
 - Gebruik duidelijke naming (consistent)
 - Vermijd duplicatie en inline styles
 - Gebruik nesting (SCSS-stijl) voor structuur
 
-<img height="480" alt="css_nesting" src="https://github.com/user-attachments/assets/d9485c2d-6404-408b-b12d-ac34551fc018" />
+<img height="480" alt="css nesting bron" src="https://github.com/user-attachments/assets/d9485c2d-6404-408b-b12d-ac34551fc018" />
 
 #### Github Regie
 - Werk in eigen branch (naam/feature)
