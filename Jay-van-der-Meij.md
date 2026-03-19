@@ -12,6 +12,7 @@
 ### Job stories opzetten
 ### Begin maken van Read.me
 ### Project planning Trello/git projects
+### ESLint opzet
 
 ***
 
