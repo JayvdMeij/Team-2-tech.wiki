@@ -47,7 +47,7 @@ Op hun profiel kunnen gebruikers hun games, vrienden en meest gespeelde games zi
 - **Stylesheet**: Charlotte en Tess
 
 <img width="720" alt="image" src="https://github.com/user-attachments/assets/e87e2fb9-ed79-4890-9967-94ce32424a11" />
-**Trello**: https://trello.com/invite/b/69a6c2e4801bbab646fc731a/ATTIa6e038c3463435151995a53035dec335C72432E8/groep-2-project-tech
+<br>Trello Board: https://trello.com/invite/b/69a6c2e4801bbab646fc731a/ATTIa6e038c3463435151995a53035dec335C72432E8/groep-2-project-tech
 
 #### Job Stories
 1. Wanneer ik op zoek ben naar nieuwe mensen om te gamen, wil ik kunnen filteren op genre, apparaat, ervaring en beschikbaarheid, zodat ik de juiste mensen kan vinden die passen bij mijn speelschema en voorkeuren.
