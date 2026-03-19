@@ -9,7 +9,7 @@
 ## Ontwerpproces
 ### Opzetten site (Express + EJS)
 ### Verzoeken naar andere gebruikers + meldingen (Requests)
-### 
+### Job stories opzetten
 
 ***
 
