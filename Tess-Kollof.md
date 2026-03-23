@@ -28,7 +28,7 @@ Bij het maken van een login/registratie pagina komt natuurlijk veel kijken, denk
 Met MongoDB heb ik veel ruzie gehad maar gelukkig zijn we eruit gekomen. Ik had namelijk eerst alle registraties laten opslaan in een lokale server in MongoDB compass waardoor niemand in mijn groepje erbij kon. Dus toen moest ik uitvogelen hoe ik dit kon oplossen. Want we willen het uiteindelijk in een cluster op kunnen slaan in MongoDB Atlas. Zo heb ik veel lopen knoeien met servers, linkjes, MongoDB for VSCode en na een paar uurtjes kwam ik er eindelijk uit met behulp van Daniël en wat youtube video's. Waardoor mijn hele team nu vanaf hun eigen computer accounts aan kan maken op hun lokale server, die de registraties doorstuurt naar de cluster! Dus dat was erg fijn toen dat eindelijk was opgelost en achteraf ook erg simpel. Ik heb in MongoDB eerst een cluster aangemaakt, deze heb ik GameMatch genoemd, vervolgens heb ik op connect > MongoDB for VS code gedrukt, de connection string gekopiëerd en geplakt in VS Code in het .env bestand achter MONGO_URI, en toen werkte het! Hierna heb ik mijn hele team toegevoegd als Admin van de cluster en hun persoonlijke connection strings gemaakt en opgestuurd. Deze moesten ze alleen nog in hun eigen .env bestand zetten samen met de DB_NAME, zodat de data naar de juiste database word gestuurd. <br>
 <img width="625" height="498" alt="image" src="https://github.com/user-attachments/assets/e8eff99c-27ac-443f-8c0f-4b3b7f2e461a" /> <br>
 
-Verder heb ik in mongoDB nu meerdere fields toegevoegd, zoals gaming platform, language en playstyle. Dit heb ik gedaan op advies van Charlotte. Zo kan zei met matching een nog betere gaming buddy vinden. Ook word de avatar van de gebruiker nu geüpload naar mongoDB, inplaats van lokaal in mercel. Dit heeft Daniël gedaan. Wanneer een gebruiker iets niet invult komt er "null" te staan.
+Verder heb ik in mongoDB nu meerdere fields toegevoegd, zoals gaming platform, language en playstyle. Dit heb ik gedaan op advies van Charlotte. Zo kan zei met matching een nog betere gaming buddy vinden. Ook word de avatar van de gebruiker nu geüpload naar mongoDB, inplaats van lokaal in mercel. Dit heeft Daniël gedaan. Wanneer een gebruiker iets niet invult komt er "null" te staan.<br>
 <img width="625" alt="image" src="https://github.com/user-attachments/assets/0e8be914-2a1f-4c0a-98b9-4fa29265a659" />
 
 
@@ -54,6 +54,6 @@ Ik ben trots op het eindresultaat van mijn login/registratie formulier. Omdat ik
 
 <br>
 **Hoe heb je problemen opgelost?**<br>
-Text
+Text bla bla
 
 ***
