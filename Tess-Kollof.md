@@ -45,8 +45,8 @@ Ik vond het coderen lastig, ik ben ook tijdens dit project erachter gekomen hoe 
 **Wat ging er goed?**<br>
 Het samenwerken binnen ons team. Iedereen is erg relaxed wat veel rust geeft. Verder ging het toepassen van bcrypt.js erg goed en het gebruiken van multer. Ik had aan het begin natuurlijk wel wat problemen met mongoDB maar toen dit eenmaal was opgelost verliep alles eigenlijk enorm soepel. Ik vond het ook erg leuk om het login/registratie formulier te ontwerpen en vervolgens te coderen. En dat het ook echt werkt is super cool en iets om trots op te zijn. Ik heb ook nog nooit zo vaak de terminal gebruikt voor een project maar dat er dus zoveel node modules zijn is ook cool om te leren. Hier zal ik in de toekomst ook zeker gebruik van maken. Ik heb verder ook nooit echt nagedacht over de veiligheid/security van een website dus het idee dat je wachtwoorden kan hashen met in dit geval bcryptjs is enorm mooi meegenomen voor een volgend project! En zal dan ook zeker een prioriteit zijn want security is enorm belangrijk. Vooral na die datalek van Odido word dit idee ook alleen maar versterkt. Verder ging het gebruiken van de API ook erg goed, en ben ik enorm tevreden met hoe goed deze API in elkaar zit.
 <br>
-** Wat kon er beter? **<br>
-
+**Wat kon er beter?**<br>
+Text
 <br>
 **Waar ben je trots op?**<br>
 Ik ben trots op het eindresultaat van mijn login/registratie formulier. Omdat ik hem er enorm goed uit vind zien, maar ook omdat hij echt werkt! Maar waar ik het aller trotst op ben is dat wanneer je registreert je games kan toevoegen die je speelt en wanneer je deze zoekt de API ook de afbeeldingen van de games laat zien. zoals je in de afbeelding kunt zien. Dit vind ik een super goeie toevoeging aan het ontwerp maar ook voor de gebruiker zodat deze niet alleen tekstuele maar ook visuele feedback krijgt van het spel.
@@ -54,5 +54,6 @@ Ik ben trots op het eindresultaat van mijn login/registratie formulier. Omdat ik
 
 <br>
 **Hoe heb je problemen opgelost?**<br>
+Text
 
 ***
