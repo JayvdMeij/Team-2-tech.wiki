@@ -57,3 +57,5 @@ Ik ben trots op het eindresultaat van mijn login/registratie formulier. Omdat ik
 Text bla bla
 
 ***
+
+[Persoonlijk verslag](https://docs.google.com/document/d/14bPZijDBBfMfD44E8PK9LUYeeXteAb9UhSOs6sN0lUA/edit?usp=sharing)
