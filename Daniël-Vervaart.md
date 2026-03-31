@@ -30,10 +30,14 @@ Waar ben je trots op?
 Hoe heb je problemen opgelost?
 
 # Wiki reflectie Week 7 & 8
-Wat ging er goed? Ik heb eindelijk de tags en de biografie werkent gekregen en een mooie vorm gegeven. Ik heb een extra JS bestand toegevoegd voor de tags. Hiermee maak ik de knoppen klikbaar en hier heb ik hun functies in gezet. Hierin wordt er per toegevoegde tag een nieuwe div aangemaakt met een class die een soort pill maakt om de tag mooi te laten zien. Hierin heb ik ook nog een remove tag gezet. De class die het dichstbij de x zit wordt dan geselecteed
+Wat ging er goed? Ik heb eindelijk de tags en de biografie werkent gekregen en een mooie vorm gegeven. Ik heb een extra JS bestand toegevoegd voor de tags. Hiermee maak ik de knoppen klikbaar en hier heb ik hun functies in gezet. Hierin wordt er per toegevoegde tag een nieuwe div aangemaakt met een class die een soort pill maakt om de tag mooi te laten zien. Hierin heb ik ook nog een remove tag gezet. De .tag-pill die het dichstbij de x zit wordt dan geselecteerd. Hierna wordt deze optie weer terug gezet tussen een van de opties die je kan kiezen voor de specifieke tag.
+
+De bio heb ik ook aangepast, zodat het niet lijkt alsof het altijd al bij die site hoorde. Het heeft nu zijn eigen box en een iets groter lettertype. Deze is nu ook beter aan te passen door een textarea. Hierdoor kan je veel meer schrijven en kan je hem ook uitrekken in het edit menu.
+
 Wat kon er beter? Hoe snel het in elkaar gezet is kon wel een heel stuk sneller, maar dit is mijn eerste keer met backend werken en alles was best nieuw.
-Waar ben je trots op?
-Hoe heb je problemen opgelost?
+
+Waar ben je trots op? De tags. Ze werken nu perfect en je kan nu uit de voorgestelde tags kiezen of een nieuwe aanmaken.
+Hoe heb je problemen opgelost? Ik heb de code bekeken op fouten, door ai laten na kijken en fouten laten uitleggen om ze te voorkomen. Zoals met de tags toevoegen. Hij voegde eerst "playstyles" toe aan de database terwijl het "playstyle" is in de database. Hier kwam ik iets te laat achter en toen moest ik alles veranderen.
 
 ***
 # Wiki Bronnen
