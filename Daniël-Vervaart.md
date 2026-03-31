@@ -22,5 +22,18 @@ Wat kon er beter?
 Waar ben je trots op?
 Hoe heb je problemen opgelost?
 
+
+# Wiki reflectie Week 6
+Wat ging er goed?
+Wat kon er beter?
+Waar ben je trots op?
+Hoe heb je problemen opgelost?
+
+# Wiki reflectie Week 7 & 8
+Wat ging er goed? Ik heb eindelijk de tags en de biografie werkent gekregen en een mooie vorm gegeven. Ik heb een extra JS bestand toegevoegd voor de tags. Hiermee maak ik de knoppen klikbaar en hier heb ik hun functies in gezet. Hierin wordt er per toegevoegde tag een nieuwe div aangemaakt met een class die een soort pill maakt om de tag mooi te laten zien. Hierin heb ik ook nog een remove tag gezet. De class die het dichstbij de x zit wordt dan geselecteed
+Wat kon er beter? Hoe snel het in elkaar gezet is kon wel een heel stuk sneller, maar dit is mijn eerste keer met backend werken en alles was best nieuw.
+Waar ben je trots op?
+Hoe heb je problemen opgelost?
+
 ***
 # Wiki Bronnen
