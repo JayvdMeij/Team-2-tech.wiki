@@ -120,3 +120,44 @@ Daarnaast hebben we ingesteld dat ESLint uitgaat van een browseromgeving, zodat 
 - Geen inline styling
 
 ---
+
+## Eigen ontwikkeling
+
+### Wat vond je lastig?
+
+Het lastigste onderdeel was het opzetten van de request-flow met meldingen. Het bijhouden van de status in de database en dit op een nette manier doorgeven aan de EJS-templates via middleware kostte meer tijd en moeite dan ik had verwacht, met veel kleine aanpassingen om het precies goed te laten werken. Ik moest goed nadenken over wanneer data opgehaald wordt en hoe ik dubbele code vermijd.
+
+Ook het leren werken met MongoDB was in het begin even wennen aangezien ik hier nog helemaal geen ervaring mee had en wel al met SQL
+---
+
+### Wat ging er goed?
+
+Het opzetten van Express en EJS ging soepel. Ik had snel een werkende basisstructuur staan waarmee het team kon beginnen. De routing en template logica kloppen, en het was prettig om te merken dat mijn back-end keuzes goed aansloten op wat de front-end nodig had.
+
+Ook de communicatie binnen het team verliep goed. Door actief vragen te stellen en mijn werk te delen, bleven we op 1 lijn.
+
+---
+
+### Wat kon er beter?
+
+Ik had eerder kunnen beginnen met de documentatie en had meer kunnen halen uit de lessen, door bijvoorbeeld vragen te stellen. In het begin lag de focus te veel op de code zelf. Voor volgende projecten is het belangrijk om documentatie als onderdeel van het ontwikkelproces te zien, niet als afronding.
+
+---
+
+### Waar ben je trots op?
+
+Ik ben trots op de request- en meldingenfunctionaliteit. Dit was technisch het meest uitdagende onderdeel, maar uiteindelijk werkt het goed en is de code overzichtelijk opgebouwd, al zeg ik het zelf. 
+
+Ook ben ik trots op het opzetten van de routes en mappenstructuur, een kleine ingreep die het hele team helpt om consistente, nette code te schrijven.
+
+---
+
+
+## Zelfreflectie
+
+Binnen het team heb ik me gericht op de back-end en geprobeerd een begrijpbare en duidelijke basis te leggen voor het hele project. Ik heb actief feedback gevraagd op mijn code en functionaliteit.
+
+Een verbeterpunt is dat ik soms te lang niks van mezelf had laten horen waardoor andere niet wisten wat ik aan het doen was. Dit kan de volgende keer beter door korte updates te geven op het moment dat andere dit ook doen. 
+
+Feedback die ik heb ontvangen:
+Een fantastische collega om mee samen te werken! Altijd betrouwbaar en behulpzaam.
