@@ -72,7 +72,7 @@ Omdat een gebruiker niet altijd online is op het moment dat er een verzoek binne
 Om de functionaliteiten te bedenken en onderbouwen, hebben we job stories gemaakt vanuit het perspectief van de gebruiker. Hiermee konden we bedenken wat wel en niet belangrijk is tijdens het project. Deze job stories zijn te vinden in de team wiki
 
 **Bewijs:**
-[[text](url)](https://github.com/JayvdMeij/Team-2-tech/wiki/Team-Wiki#job-stories)
+(https://github.com/JayvdMeij/Team-2-tech/wiki/Team-Wiki#job-stories)
 
 ---
 
