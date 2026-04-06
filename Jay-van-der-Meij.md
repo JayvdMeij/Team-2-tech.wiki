@@ -43,3 +43,24 @@ Ze afbeelding van de mappen structuur hieronder.
 
 ---
 
+### Taak 2 – Verzoeken naar andere gebruikers + meldingen (Requests)
+
+**Competentie: Prototypen & uitwerken | Vakkundig & onderzoekend ontwerpen**
+
+Een kernfunctionaliteit van de matching website is dat gebruikers elkaar kunnen matchen via verzoeken. Ik heb de volledige request-flow opgezet: een gebruiker stuurt een verzoek, de ontvanger krijgt een melding en kan accepteren of weigeren.
+
+Voor de real-time meldingen heb ik `Socket.io` gebruikt. Zodra een gebruiker een verzoek verstuurt, wordt dit via een socket-event direct doorgestuurd naar de ontvanger — zonder dat de pagina herladen hoeft te worden.
+
+Omdat een gebruiker niet altijd online is op het moment dat er een verzoek binnenkomt, sla ik alle verzoeken ook op in `MongoDB`. Bij het inloggen worden openstaande verzoeken opgehaald uit de database en alsnog getoond. Zo mist een gebruiker nooit een verzoek.
+
+**Technische keuzes:**
+- `Socket.io` voor real-time communicatie, zoals de directe melding als de ontvanger online is.
+- `MongoDB` als fallback zodat verzoeken worden opgeslagen voor als de gebruiker offline is en ze later nog kan ontvangen
+- Status-veld in de database (`pending`, `accepted`, `declined`) voor overzichtelijk statusbeheer.
+- Aparte collectie voor verzoeken, los van gebruikersdata, voor schaalbaarheid en overzicht.
+
+**Bewijs:**
+<img width="674" height="445" alt="Schermafbeelding 2026-04-06 152327" src="https://github.com/user-attachments/assets/43ceac72-c45e-4712-8b4a-2ae7a37959de" />
+
+
+---
