@@ -60,7 +60,63 @@ Omdat een gebruiker niet altijd online is op het moment dat er een verzoek binne
 - Aparte collectie voor verzoeken, los van gebruikersdata, voor schaalbaarheid en overzicht.
 
 **Bewijs:**
+<br>
 <img width="674" height="445" alt="Schermafbeelding 2026-04-06 152327" src="https://github.com/user-attachments/assets/43ceac72-c45e-4712-8b4a-2ae7a37959de" />
 
+---
+
+### Taak 3 – Job stories opzetten
+
+**Competentie: Conceptualiseren & verbeelden | Oriënteren & begrijpen**
+
+Om de functionaliteiten te bedenken en onderbouwen, hebben we job stories gemaakt vanuit het perspectief van de gebruiker. Hiermee konden we bedenken wat wel en niet belangrijk is tijdens het project. Deze job stories zijn te vinden in de team wiki
+
+**Bewijs:**
+[[text](url)](https://github.com/JayvdMeij/Team-2-tech/wiki/Team-Wiki#job-stories)
+
+---
+
+### Taak 4 – Begin maken van de README
+
+**Competentie: Prototypen & uitwerken | Professioneel & georganiseerd ontwerpen**
+
+Een goede README is belangrijk voor elk technisch project. Ik heb de eerste versie van de README opgezet, zodat andere snel begrijpen wat het project inhoudt, hoe ze het lokaal kunnen draaien en welke technologieën gebruikt worden. Het was een hele simpele versie met maar een paar onderdelen, zoals:
+- Projectomschrijving en doel
+- Installatie-instructies (Node.js, MongoDB, npm install)
+- Omgevingsvariabelen (`.env`-bestand)
+- Mappenstructuur
+
+---
+
+### Taak 5 – Projectplanning (Trello / GitHub Projects)
+
+**Competentie: Professioneel & georganiseerd ontwerpen | Samen ontwerpen**
+
+Ik heb bijgedragen aan de projectplanning door taken in te vullen in zowel Trello als GitHub Projects. Eerst maakte we gebruik van Trello aangezien de groep hier bekend mee is. Later zijn we overgestap naar GitHub Projects zodat de docenten hier ook bij kunnen onze progressie kunnen volgen *.
+
+Ik heb mijn eigen taken aangemaakt en bijgehouden, en regelmatig de status bijgewerkt zodat het team een overzicht had. Het bord hielp om te zien waar we stonden als team en als individu. Ook tijdens de onofficele weekelijkse meeting werd dit ook gebruikt
+
+**Bewijs:**
+<br>
+<img width="1616" height="669" alt="Schermafbeelding 2026-04-06 154126" src="https://github.com/user-attachments/assets/05c90cc4-5502-4052-b2f5-da5842b0b0d3" />
+<img width="1437" height="625" alt="Schermafbeelding 2026-04-06 154147" src="https://github.com/user-attachments/assets/202c103e-cab7-4519-83d7-eea641552a27" />
+
+---
+
+### Taak 6 – ESLint opzet
+
+**Competentie: Vakkundig & onderzoekend ontwerpen | Professioneel & georganiseerd ontwerpen**
+
+Om de codekwaliteit te waarborgen heb ik samen met Charlotte ESLint opgezet in het project. ESLint controleert automatisch op mogelijke fouten in de code en helpt om consistente code te schrijven.
+
+We hebben een `eslint.config.js` configuratiebestand aangemaakt volgens de config van ESLint. Hierin maken we gebruik van de standaard aanbevolen regels via de `@eslint/js` preset. Deze regels richten zich voornamelijk op het voorkomen van fouten, zoals ongebruikte variabelen en ongedefinieerde variabelen.
+
+Daarnaast hebben we ingesteld dat ESLint uitgaat van een browseromgeving, zodat globale variabelen zoals `window` en `document` correct worden herkend.
+
+**Configuratie-keuzes:**
+- Gebruik van de `@eslint/js` recommended configuratie voor basis foutdetectie
+- Toepassing op alle JavaScript-bestanden (.js, .mjs, .cjs)
+- Browser globals ingeschakeld via de globals package
+- Geen inline styling
 
 ---
