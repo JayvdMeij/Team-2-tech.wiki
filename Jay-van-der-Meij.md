@@ -37,6 +37,8 @@ Ze afbeelding van de mappen structuur hieronder.
 - `dotenv` voor het beheren van omgevingsvariabelen, zodat het project veilig en configureerbaar blijft.
 
 **Bewijs:**
-
+<img width="299" height="743" alt="Schermafbeelding 2026-04-06 151010" src="https://github.com/user-attachments/assets/e3a34d0d-85e3-4421-ac07-0e4480c20ffb" />
+<img width="304" height="722" alt="Schermafbeelding 2026-04-06 150947" src="https://github.com/user-attachments/assets/bb64a431-14ba-405c-9b0f-2a8f32a654e9" />
 
 ---
+
