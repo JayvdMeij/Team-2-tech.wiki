@@ -101,6 +101,9 @@ Op hun profiel kunnen gebruikers hun games, vrienden en meest gespeelde games zi
 - **dotenv** — omgevingsvariabelen; commit het `.env`-bestand **nooit**
 
 
+***
+
+
 ### Stylesheet standaarden
 - Groepeer styles per pagina/component
 - Gebruik duidelijke comments
