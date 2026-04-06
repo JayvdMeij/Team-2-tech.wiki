@@ -68,6 +68,39 @@ Op hun profiel kunnen gebruikers hun games, vrienden en meest gespeelde games zi
 
 ### Codestandaarden
 
+#### Naamgeving
+
+- Gebruik camelCase voor variabelen, functies en parameters: `userName`, `getProfileData`
+- Bestandsnamen zijn lowercase met koppeltekens: `user-profile.js`, `login-form.ejs`
+
+---
+
+#### Commentaar
+
+- Schrijf commentaar en code altijd in het Engels
+- Elke functie krijgt een korte beschrijving boven de definitie
+- Beschrijf wat de functie doet, niet hoe
+- Vermijd onnodige commentaar bij voor de hand liggende code
+- Gebruik inline commentaar alleen bij complexe of niet-vanzelfsprekende logica
+
+---
+
+#### Code opmaak
+
+- Inspringing: 2 spaties (afgedwongen via ESLint)
+- Puntkomma's: altijd aan het einde van een statement
+- Aanhalingstekens: enkele aanhalingstekens `'` voor strings
+- Max regellengte: 80 tekens
+- Gebruik `const` standaard, `let` als de waarde verandert — gebruik nooit `var`
+
+---
+
+#### Tools
+
+- **Nodemon** — auto-restart tijdens development
+- **dotenv** — omgevingsvariabelen; commit het `.env`-bestand **nooit**
+
+
 ### Stylesheet standaarden
 - Groepeer styles per pagina/component
 - Gebruik duidelijke comments
