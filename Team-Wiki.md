@@ -55,6 +55,23 @@ Op hun profiel kunnen gebruikers hun games, vrienden en meest gespeelde games zi
 3. Als ik een match vind die aan mijn voorkeuren voldoet, wil ik gemakkelijk een verzoek naar diegene sturen, zodat ik snel kan beginnen met gamen of een gesprek kan starten om plannen te maken.
 4. Als ik contact heb met meerdere gamers, wil ik een overzicht van mijn vriendenlijst kunnen bekijken, zodat ik mijn vrienden makkelijk een overzicht kan houden en snel de actieve gamesessies zie.
 
+## Gebruikersbelangen
+
+Op basis van de job stories en het doel van de matching website zijn de belangrijkste gebruikersbelangen vastgesteld. Deze belangen vormen de basis voor de keuzes binnen matchmaking, filtering en interface.
+
+De doelgroep bestaat uit gamers die op zoek zijn naar andere spelers met vergelijkbare interesses. Vanuit dit oogpunt hebben we de volgende gebruikersbelangen neergezet:
+
+* Gebruikers willen snel relevante matches vinden die aansluiten op hun interesses
+* Gebruikers willen gericht kunnen filteren op voorkeuren zoals game, platform, ervaring en beschikbaarheid
+* Gebruikers willen een overzichtelijke interface zonder overbodige of irrelevante opties
+* Gebruikers willen direct zien wie online is en beschikbaar om te spelen
+* Gebruikers willen hun profiel duidelijk kunnen tonen, zodat anderen snel kunnen beoordelen of er een match is
+* Gebruikers willen eenvoudig contact kunnen leggen met andere gamers
+* Gebruikers willen dat hun gegevens correct worden opgeslagen en gebruikt binnen de matching
+* Gebruikers verwachten een consistente en duidelijke visuele structuur
+
+Deze gebruikersbelangen worden doorvertaald naar concrete ontwerpkeuzes binnen het platform.
+
 ## Moodboard en Layout (Tess en Charlotte)
 - **Inspiratie**: Website
 
