@@ -1,24 +1,42 @@
-# Wiki van Jay
+# Wiki van Jay – Back-end Developer
 
-***
+## Functionaliteit: Back-end (Express + EJS)
 
-## Back-end persoon
+### Taken en verantwoordelijkheden
 
-***
+Binnen dit project ben ik voornamelijk verantwoordelijk voor de back-end van de matching website. Hierin valt het opzetten van de server met Express, het renderen van pagina's met EJS, het verwerken van verzoeken tussen gebruikers en de melding maken die daarbij hoort. Daarnaast heb ik bijgedragen aan de projectplanning via Trello en GitHub Projects, en heb ik samen met Charlotten ESLint opgezet om codekwaliteit te waarborgen.
+
+---
+
+## Inleiding
+
+In deze wiki leg ik mijn persoonlijk projectproces vast. Voor elke taak beschrijf ik wat ik heb gedaan, welke beslissingen ik heb genomen en wat het resultaat was. 
+
+De competenties zijn verwerkt in de taken zelf. Dit laat zien hoe oriëntatie, conceptontwikkeling, implementatie, evaluatie en samenwerking samenkomen in mijn proces en bijdragen aan het eindproduct.
+
+---
 
 ## Ontwerpproces
-### Opzetten site (Express + EJS)
-### Verzoeken naar andere gebruikers + meldingen (Requests)
-### Job stories opzetten
-### Begin maken van Read.me
-### Project planning Trello/git projects
-### ESLint opzet
 
-***
+### Taak 1 – Opzetten van de site (Express + EJS)
 
-## Eigen ontwikkeling
-**Wat vond je lastig?**<br>
-**Wat ging er goed?**<br>
-**Wat kon er beter?**<br>
-**Waar ben je trots op?**<br>
-**Hoe heb je problemen opgelost?**
+**Competentie: Oriënteren & begrijpen | Prototypen & uitwerken**
+
+Aan het begin van het project heb ik de basis gelegd voor de website. Ik heb gekeken hoe Express het beste ingezet kan worden als back-end framework en hoe EJS als templating werkt om dynamische pagina's in te laden.
+
+Ik ben gestart met een standaard `routes/pages.js` die alle routes bevatte. Al snel merkte ik dat dit onoverzichtelijk werd naarmate het project groeide, dus heb ik dit verbeterd naar losse routebestanden per functie (bijvoorbeeld `routes/auth.js`, `routes/profile.js`). Dit maakt de code beter leesbaar en makkelijker te onderhouden.
+
+Ze afbeelding van de mappen structuur hieronder.
+
+
+`dotenv` heb ik opgezet om gevoelige data zoals de MongoDB-connectiestring en sessie-sleutels op te slaan in een `.env`-bestand, zodat deze niet op github terechtkomen.
+
+**Beslissingen:**
+- Begonnen met één centrale `routes/pages.js`, later omgezet naar losse routebestanden per functie voor betere structuur, overzicht en verminderen van merge conflicten.
+- `views/partials` voor herbruikbare onderdelen zoals de header, footer en formulieren. Zo hoef je deze maar op één plek aan te passen.
+- `dotenv` voor het beheren van omgevingsvariabelen, zodat het project veilig en configureerbaar blijft.
+
+**Bewijs:**
+
+
+---
