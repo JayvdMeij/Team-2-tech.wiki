@@ -90,7 +90,7 @@ Wat kon er beter? Hoe snel het in elkaar gezet is kon wel een heel stuk sneller,
 
 Waar ben je trots op? De tags. Ze werken nu perfect en je kan nu uit de voorgestelde tags kiezen of een nieuwe aanmaken. Hoe heb je problemen opgelost? Ik heb de code bekeken op fouten, door ai laten na kijken en fouten laten uitleggen om ze te voorkomen. Zoals met de tags toevoegen. Hij voegde eerst "playstyles" toe aan de database terwijl het "playstyle" is in de database. Hier kwam ik iets te laat achter en toen moest ik alles veranderen. 
 
-###Before en after van week 8: 
+### Before en after van week 8: 
 
  
 <img width="1479" height="719" alt="Screenshot 2026-03-24 at 14 00 18" src="https://github.com/user-attachments/assets/0f7cd1e0-d7e2-4213-b8f0-02cb9abd29a4" />
@@ -101,7 +101,7 @@ Waar ben je trots op? De tags. Ze werken nu perfect en je kan nu uit de voorgest
 
  
 
-##Bronnen 
+## Bronnen 
 
 Copilot.com (voor hulp met het uitleggen van hoe de code werkt) 
 
