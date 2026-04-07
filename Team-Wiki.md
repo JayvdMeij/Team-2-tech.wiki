@@ -1,7 +1,39 @@
 # Matching Website Documentatie Ontwerpproces
 
+**Deze wiki documenteert:**
+
+* Wat we hebben onderzocht (product)
+* Hoe we dit hebben gemaakt (proces)
+* Waarom keuzes zijn gemaakt (onderbouwing)
+
 ## Concept
 De Matching Website is er om gamers met gelijke interesses eenvoudig met elkaar in contact te brengen. Het platform biedt gebruikers de mogelijkheid om profielen aan te maken en via gedetailleerde filters medespelers te vinden die hetzelfde spelen, dezelfde apparaten gebruiken, en op vergelijkbare tijden beschikbaar zijn. Het doel is om gamers te helpen nieuwe connecties te maken, zodat ze niet langer alleen hoeven te gamen.
+
+## Probleemdefinitie
+
+Uit analyse van de doelgroep blijkt:
+* Gamers hebben moeite om geschikte medespelers te vinden
+* Huidige platformen (Discord, forums) zijn ongestructureerd
+* Matchen gebeurt vaak handmatig en inefficiënt
+
+**Kernprobleem:** _"Gebruikers missen een centrale en duidelijke manier om snel gaming partners te vinden."_
+
+## Gebruikersonderzoek
+**1. Methode**
+* Desk research (bestaande platforms zoals Discord en Steam)
+* Analyse van gebruikersgedrag binnen gaming communities
+* Aannames gevalideerd via teamdiscussie en testscenario’s
+
+**2. Belangrijkste inzichten**
+* Gebruikers willen snel matches, niet eindeloos zoeken
+* Beschikbaarheid is net zo belangrijk als gamekeuze
+* Platform (pc/console) is een harde filter
+* Direct contact (bijv. Discord) verlaagt frictie
+
+**3. Vertaling naar ontwerp**
+* Focus op filtering i.p.v. algoritmische matching
+* Realtime beschikbaarheid zichtbaar maken
+* Integratie met bestaande communicatieplatformen
 
 ## Werking van de Website
 Na registratie en inloggen kunnen gebruikers hun profiel opstellen, inclusief voorkeuren zoals leeftijd, geslacht, favoriete games, gebruikte apparaten (bijv. Nintendo Switch, pc, mobiel, Steamdeck) en ervaring per game. Via de zoekpagina kunnen ze andere gamers vinden door voorkeuren in te stellen, zoals gametype, platform, en online beschikbaarheid.
@@ -18,6 +50,11 @@ De website heeft de volgende filtermogelijkheden om relevante matches te vinden:
 
 ## Profielpagina en Functionaliteiten
 Op hun profiel kunnen gebruikers hun games, vrienden en meest gespeelde games zien. Ook wordt de game die op dat moment gespeeld wordt weergegeven, evenals de beschikbaarheid van de gebruiker. Dit maakt het mogelijk snel een actieve gamer te vinden die direct beschikbaar is voor een game.
+
+1. Matching en filteren: Deze zijn direct afgeleid van gebruikersbehoeften en verhogen de kans op relevante matches.
+2. Inloggen/Registreren: Gebruikers opslaan en veilighouden.
+3. Profielpagina: Transparantie versnelt beslissingen en verlaagt contactdrempel.
+4. Vriendensysteem: Bestaande connecties zichtbaar maken.
 
 ## Tech en Back-End
 - **Frontend**: HTML, CSS, JavaScript
@@ -80,6 +117,13 @@ Deze gebruikersbelangen worden doorvertaald naar concrete ontwerpkeuzes binnen h
 - layout gebaseerd op de me-fi prototype (Gemaakt door Charlotte)
 
 <img width="1920" alt="Me-Fi Prototype matching website Figma" src="https://github.com/user-attachments/assets/475796ba-f32d-47a6-938d-c546d35a1d02" />
+
+## Teamverdeling
+
+* Login / Registratie: Tess
+* Verzoeken & notificaties: Jay
+* Profiel: Daniel
+* Matching & filters: Charlotte
 
 ## Standaarden
 
