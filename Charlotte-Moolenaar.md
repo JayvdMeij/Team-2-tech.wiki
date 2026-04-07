@@ -13,7 +13,7 @@ In deze persoonlijke wiki reflecteer ik op mijn rol binnen het team, mijn techni
 
 Binnen het team had ik vooral de rol van organisator en developer (frontend en backend).
 
-### Aan de organisatiekant hield ik mij bezig met:
+**Aan de organisatiekant hield ik mij bezig met:**
 - het opzetten en bijhouden van de planning in Trello en GitHub
 - het structureren en bijwerken van de teamwiki
 - het beheren van overzicht en voortgang tijdens meet-ups
@@ -26,7 +26,7 @@ Binnen het team had ik vooral de rol van organisator en developer (frontend en b
 <img width="1080" alt="team-wiki github" src="https://github.com/user-attachments/assets/47776724-0ef5-4092-91cf-14ad7b46db1e" />
 
 
-### Aan de technische kant werkte ik aan:
+**Aan de technische kant werkte ik aan:**
 - de matchmaking-functionaliteit
 - het opzetten en verbeteren van filtering met ListJS
 - het vergelijken en verwerken van gebruikersdata
@@ -143,7 +143,7 @@ Deze evaluatie bevestigde dat mijn ontwerpkeuze voor filtering binnen gematchte 
 
 Tijdens het ontwikkelen van de functionaliteit heb ik ook gekeken naar de kwaliteit van de website op het gebied van performance en toegankelijkheid.
 
-### Toegankelijkheid
+**Toegankelijkheid**
 
 Bij het bouwen van de interface heb ik rekening gehouden met basisprincipes van toegankelijkheid en WCAG-richtlijnen. Dit heb ik samen met mijn team besproken, waarbij ik uiteindelijk ook standaarden had gemaakt die iedereen kon volgen.
 
@@ -160,7 +160,7 @@ Dit zorgt ervoor dat de website beter leesbaar en bruikbaar is voor verschillend
 
 <img width="1080" alt="kleur contrast test" src="https://github.com/user-attachments/assets/8bc748d5-1576-400f-af21-2a9dc3613097" />
 
-### Performance
+**Performance**
 
 Tijdens het project heb ik nagedacht over performance, met name in relatie tot schaalbaarheid. Naarmate er meer gebruikers en data in de applicatie komen, kan het laden van matches en filtering langer duren.
 
@@ -180,9 +180,9 @@ Dit is een mogelijke vervolgstap voor verdere optimalisatie van de website.
 
 Tijdens het project heb ik verschillende feedbackgesprekken gehad waarin ik actief vragen stelde en feedback teruggaf. Door deze feedbackmomenten ben ik mij bewuster geworden van het belang van communicatie binnen een team en hoe dit een directe invloed heeft op het eindresultaat.
 
-### Feedbacksessies GitHub (Ivo Nijhuis en team)
+**Feedbacksessies GitHub (Ivo Nijhuis en team)**
 
-#### Voorbereiding (vragen):
+Voorbereiding (vragen):
 - Is onze huidige communicatie via Trello voldoende?
 - Hoe kan ik mijn werk en voortgang beter zichtbaar maken binnen het team?
 - Is de structuur van onze GitHub (wiki, README, projecten) duidelijk genoeg?
@@ -200,9 +200,9 @@ Ook de README en de algemene GitHub-structuur konden duidelijker. Samen met Jay 
 
 <img width="1080" alt="github team-wiki standaarden" src="https://github.com/user-attachments/assets/4f8baa8a-c2c3-463a-8ceb-f2b16d6030a5" />
 
-### Feedbacksessies codekwaliteit en werkwijze
+**Feedbacksessies codekwaliteit en werkwijze**
 
-#### Voorbereiding (vragen):
+Voorbereiding (vragen):
 - Waar moeten we nog op letten?
 - Zijn mijn pull requests duidelijk en overzichtelijk genoeg voor het team?
 - Hoe kunnen we als team consistent werken in GitHub?
@@ -213,9 +213,9 @@ Ik heb dit toegepast door mijn code kritischer te bekijken en te controleren op 
 
 <img width="1080" alt="Github PR door Charlotte voorbeeld" src="https://github.com/user-attachments/assets/6dd89dfd-d3d8-4180-bc7e-e33f3ce19a7b" />
 
-### Feedbacksessie persoonlijke wiki (Sonja Rouwhorst)
+**Feedbacksessie persoonlijke wiki (Sonja Rouwhorst)**
 
-#### Voorbereiding (vragen):
+Voorbereiding (vragen):
 - Is de opbouw van mijn persoonlijke wiki logisch en duidelijk?
 - Kan ik mijn wiki goed gebruiken voor mijn design rationale?
 - Wat mis ik nog om mijn persoonlijke ontwikkeling goed te laten zien?
@@ -274,28 +274,28 @@ Wat ik uit deze ervaring meeneem, is dat samenwerking draait om zichtbaarheid, c
 
 ## Persoonlijke reflectie op samenwerking
 
-### Wat was mijn rol?
+**Wat was mijn rol?**
 
 Binnen het team had ik de rol van organisator en developer. Ik was verantwoordelijk voor het aanbrengen van structuur binnen het project, zoals de planning in Trello en GitHub en het onderhouden van de teamwiki. Daarnaast droeg ik bij aan de technische kant van de website, met name op het gebied van matchmaking en filtering.
 
 Ik zorgde ervoor dat het team niet alleen aan functionaliteiten werkte, maar dit ook deed volgens een duidelijke en consistente werkwijze. Op die manier droeg ik bij aan een efficiënte samenwerking en een goed eindresultaat.
 
-### Hoe vroeg ik om hulp?
+**Hoe vroeg ik om hulp?**
 
 In het begin probeerde ik problemen vooral zelf op te lossen. Hierdoor duurde het soms langer voordat ik tot een oplossing kwam en was mijn werk minder zichtbaar voor het team. Later in het project ben ik sneller hulp gaan vragen. Vooral bij problemen waarbij meerdere oplossingen mogelijk waren, heb ik dit besproken met mijn team.
 
-### Voorbeelden
+**Voorbeelden**
 
 - Bij het matchmakingprobleem heb ik hulp gevraagd, waardoor ik erachter kwam dat het probleem in de backend zat
 - Bij het filteren met ListJS heb ik samen met het team en buitenaf gekeken naar de beste oplossing
 
-### Wat heb ik geleerd?
+**Wat heb ik geleerd?**
 
 - samen ontwerpen betekent dat je niet alles alleen doet, maar samen keuzes maakt
 - hulp vragen zorgt ervoor dat je sneller en beter tot een oplossing komt
 - het is belangrijk om je werk zichtbaar te maken voor je team en docent
 
-### Wat neem ik mee?
+**Wat neem ik mee?**
 
 - mijn werk eerder delen met het team
 - sneller hulp vragen als ik vastloop
