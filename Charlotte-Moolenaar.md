@@ -254,7 +254,7 @@ Ik heb ook bijgedragen aan de structuur binnen GitHub. Ik gebruikte labels en du
 
 Door deze aanpak heb ik bijgedragen aan een georganiseerde workflow en een betere samenwerking binnen het team.
 
-## Persoonlijke reflectie op samenwerking
+## Persoonlijke Reflectie
 
 Tijdens dit project heb ik een duidelijke ontwikkeling doorgemaakt in mijn manier van samenwerken binnen een team.
 
@@ -272,7 +272,7 @@ Een voorbeeld hiervan is het probleem met de matchmakingdata. In plaats van dit 
 
 Wat ik uit deze ervaring meeneem, is dat samenwerking draait om zichtbaarheid, communicatie en het betrekken van anderen. In toekomstige projecten zal ik vanaf het begin mijn voortgang actief delen in meet-ups en eerder hulp inschakelen om efficiënter te werken.
 
-## Persoonlijke reflectie op samenwerking
+### Persoonlijke reflectie op samenwerking
 
 **Wat was mijn rol?**
 
