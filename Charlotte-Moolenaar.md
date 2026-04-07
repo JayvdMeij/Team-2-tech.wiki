@@ -1,87 +1,280 @@
-# Wiki Reflectie Charlotte
+# Persoonlijke Wiki Reflectie – Charlotte
 
-**Functionaliteit:** Matchmaking / ListJS
+**Project:** Matching website  
+**Focus:** Matchmaking / ListJS  
 
-**Taken en verantwoordelijkheden:**
-<br>Binnen dit project ben ik verantwoordelijk voor de planning. Daarnaast zorg ik voor de consistentie en kwaliteit van het stylesheet samen met Tess en houd ik de structuur en inhoud van de wiki in de gaten.
+## Inleiding
 
-## Inleiding  
-In deze wiki leg ik mijn projectproces vast aan de hand van de taken die ik heb uitgevoerd. Voor elke taak beschrijf ik wat ik heb gedaan, welke beslissingen ik heb genomen en wat het resultaat was. Op deze manier laat ik zien hoe mijn werk zich gedurende het project ontwikkelt en hoe ik mijn beslissingen onderbouw met onderzoek en praktische toepassing.  
+Binnen dit project heb ik samen met anderen (Tess, Jay en Daniel) gewerkt aan een matching website voor gamers. Het doel van de applicatie is om gebruikers te koppelen aan andere spelers op basis van gedeelde interesses en voorkeuren, zoals games, talen en speelstijl.
 
-De competenties zijn in de taken zelf verwerkt. Dit laat zien hoe onderzoek, conceptontwikkeling, implementatie, evaluatie en samenwerking samenkomen binnen mijn proces en bijdragen aan het eindproduct (matching website).
+In deze persoonlijke wiki reflecteer ik op mijn rol binnen het team, mijn technische en persoonlijke bijdrage en mijn ontwikkeling gedurende het project. Daarbij laat ik zien hoe ik feedback heb opgehaald en toegepast, hoe ik hulpvragen heb ingezet en hoe mijn keuzes tot stand zijn gekomen.
 
+## Mijn rol binnen het team
 
-***
+Binnen het team had ik vooral de rol van organisator en developer (frontend en backend).
 
-## Taak 1 – Opzetten van de planning (Trello x Github)
+### Aan de organisatiekant hield ik mij bezig met:
+- het opzetten en bijhouden van de planning in Trello en GitHub
+- het structureren en bijwerken van de teamwiki
+- het beheren van overzicht en voortgang tijdens meet-ups
+- het meedenken over teamafspraken zoals PR-structuur en werkwijze
 
-Aan het begin van het project heb ik me gericht op het opstellen van een duidelijk en praktisch schema. Ik heb onderzocht hoe we Trello het beste konden inzetten als projectmanagementtool. Daarbij heb ik verschillende werkwijzen bekeken, zoals een volledig opzet en het gebruik van github om processen te automatiseren of te structureren.
+<img width="1080" alt="trello board team" src="https://github.com/user-attachments/assets/2cfd9fdd-63a5-4dc1-a78c-7eaa9a4d62ff" />
 
-Op basis van dit onderzoek heb ik gekozen voor een overzichtelijke structuur, waarin taken zijn onderverdeeld in kolommen zoals **Backlog**, **Ready**, **Inprogress**, **Code Review / Testing** en **Completed**. Deze structuur zorgt ervoor dat de voortgang van het project in één keer te zien is en dat iedereen weet waar hij of zij mee bezig is.  
+### Aan de technische kant werkte ik aan:
+- de matchmaking-functionaliteit
+- het opzetten en verbeteren van filtering met ListJS
+- het vergelijken en verwerken van gebruikersdata
+- het beheren van consistentie in styling samen met Tess
 
-Ik heb het team ook laten zien hoe Trello werkt. Ik heb een korte uitleg gegeven en samen hebben we afgesproken hoe we taken moeten formuleren, wie waarvoor verantwoordelijk is en hoe we de status van taken bijhouden. Door deze richtlijnen van tevoren vast te leggen, hebben we een consistente werkwijze opgezet.
+Gedurende het project ben ik steeds meer gaan combineren tussen deze rollen. Ik merkte dat goed technisch werk pas echt waarde heeft wanneer het zichtbaar, gestructureerd en afgestemd is binnen het team, bijvoorbeeld door duidelijke PR's.
 
-**Bewijs:** 
+## Oriëntatie en uitgangspunten
 
-<img height="480" alt="trello-board" src="https://github.com/user-attachments/assets/557aaf31-a318-4831-927b-ea0f65e40b6c" />
+Bij de start van het project heb ik gekeken naar wat belangrijk is voor de gebruiker van de matching website. Hierbij heb ik samen met Tess gekeken naar het concept, doelgroep en belangen.
 
-<img height="480" alt="github-trello-overzetten" src="https://github.com/user-attachments/assets/46acd353-c30f-4599-aae3-06e3ff2d3edc" />
+De doelgroep bestaat uit gamers die op zoek zijn naar andere spelers met vergelijkbare interesses. Daaruit kwamen voor mij de volgende uitgangspunten:
 
+- matches moeten relevant zijn en gebaseerd op echte voorkeuren
+- gebruikers willen snel overzicht van mogelijke matches
+- filtering moet logisch en niet overweldigend zijn
+- de interface moet duidelijk en consistent zijn met de hele applicatie
+- gebruikersdata moet betrouwbaar worden verwerkt
 
-## Taak 2 – Structuur en communicatie (wekelijkse meetings en wiki)
+Deze uitgangspunten hebben richting gegeven aan mijn keuzes tijdens het ontwerpen en maken van de matchmaking en filtering.
 
-Om ervoor te zorgen dat onze samenwerking soepel verloopt, heb ik een vaste structuur voor onze communicatie opgezet. We hebben afgesproken om elke maandag een meeting te houden om de week goed te beginnen. Tijdens deze meeting bespreken we de voortgang, verdelen we nieuwe taken en delen we inzichten of eventuele problemen die we zijn tegengekomen.
+## Technische aanpak en inzichten
 
-Dit zorgt ervoor dat iedereen betrokken blijft bij het project en dat we snel kunnen reageren als er iets niet goed gaat. Het helpt ook bij aan de zichtbaarheid binnen het team, omdat iedereen inzicht heeft in elkaars werk.
+Tijdens het project heb ik gewerkt met verschillende manieren van data verwerken. In eerste instantie heb ik geprobeerd om data op te halen via JSON. Dit was de eerste stap, zodat ik wist welke data ik nodig had, hoe het vergelijken ervan werkte en hoe het eruit kwam te zien. Later ben ik overgestapt naar MongoDB om echte gebruikersgegevens te laten matchen.
 
-Tegelijkertijd onderhoud ik actief de GitHub Wiki. Hier documenteer ik de stappen die we nemen, de keuzes die we maken en de voortgang van het project. Dit zorgt ervoor dat het proces niet alleen wordt uitgevoerd, maar ook controleerbaar is.
+Ik heb onderzocht:
 
-Het resultaat is een duidelijke communicatiestructuur en een goed gedocumenteerd proces, wat belangrijk is voor zowel samenwerking als evaluatie.
+- hoe data vanuit registratie wordt opgeslagen
+- hoe sessiedata en database-data samenhangen
+- hoe data via templating op de pagina wordt weergegeven
+- hoe gebruikers met elkaar vergeleken kunnen worden voor matchmaking
+- hoe ListJS gebruikt kan worden voor filtering (zoeken / sorteren / filteren)
 
-**Bewijs:**
+Een belangrijk inzicht was dat de matchmaking alleen goed werkt wanneer alle gebruikersdata volledig en correct in de database staat. Dit werd duidelijk toen bleek dat bepaalde gegevens alleen in de sessie stonden en daardoor niet beschikbaar waren voor matching.
 
-## Taak 3 – Vooronderzoek naar het concept
+## Ontwerpkeuzes en uitwerking
 
-In deze fase heb ik me gericht op het begrijpen van het probleem en de gebruiker. Ik heb onderzocht samen met Tess wie de doelgroep is en wat hun behoeften en verwachtingen zijn. Op basis hiervan heb ik beoordeeld welke functionaliteiten relevant zijn en hoe deze kunnen bijdragen aan een oplossing.
+Tijdens het ontwerpen van de matchmaking en filtering heb ik verschillende opties overwogen. Vooral bij filtering liep ik tegen een belangrijk probleem aan: gebruikers werden al vooraf gematcht, waardoor een standaardfiltersysteem niet logisch werkte.
 
-Ik heb deze inzichten vertaald naar job stories. Door met job stories te werken, bleef de focus liggen op wat de gebruiker wil bereiken, in plaats van uitsluitend op technische kenmerken. Dit helpt bij het maken van keuzes die echt waarde toevoegen voor de gebruiker.
+Ik heb verschillende richtingen bekeken:
 
-Daarnaast heb ik gewerkt aan het opstellen van de algemene flow voor de website. Hierdoor kon ik een eerste structuur neergezet voor hoe het systeem zou moeten werken en hoe een gebruiker door de website navigeert. Ook heb ik de eerste richting voor het prototype bepaald.
+- alle mogelijke filteropties tonen (te breed)
+- alleen filteren op basis van de huidige gebruiker (te klein)
+- filteren op basis van de gematchte gebruikers
 
-Dit vooronderzoek zorgde ervoor dat het team op één lijn zat en bood een duidelijke basis voor verdere ontwikkeling. Dit voorkomt dat er later in het proces grote wijzigingen nodig zijn.
+De eerste optie zorgde voor te veel irrelevante keuzes. De tweede optie sloot niet altijd aan op de resultaten. Op basis hiervan en de brainstormsessie die ik samen met het team had, heb ik gekozen voor filtering op basis van de tags van de gematchte gebruikers. Hierdoor blijven de filteropties relevant en overzichtelijk.
 
-Het resultaat is een goed onderbouwd concept met duidelijke principes, gebaseerd op gebruikersbehoeften en vertaald naar concrete ideeën.
+Deze keuze heb ik technisch uitgewerkt met ListJS, waarbij de filtering wordt gemaakt op de zichtbare matches.
 
-**Bewijs:**
+## Testen en verbeteren
 
-## Taak 4 – Onderzoek naar standaarden en samenwerking
+Tijdens het project heb ik een gebruikerstest uitgevoerd om te evalueren of de matchmaking en filtering logisch en begrijpelijk zijn voor gebruikers. Het doel van deze test was om te controleren of de gemaakte ontwerpkeuzes aansluiten op de verwachtingen en behoeften van de doelgroep.
 
-Om de kwaliteit van het project te garanderen, heb ik onderzoek gedaan naar de normen die we moeten toepassen. Ik heb gekeken naar technische normen, zoals codeerconventies en GitHub-workflows, maar ook naar visuele consistentie via een stylesheet.
+### 1. Methode
 
-Samen met een teamgenoot heb ik de stylesheet doorgenomen. Daarbij hebben we afspraken gemaakt over kleuren, typografie en de algemene vormgeving, zodat het product een geheel vormt en er consistent uitziet.
+Voor deze evaluatie heb ik gebruikgemaakt van een eenvoudige testmethode gebaseerd op CMD Methods, waarbij observatie en een kort interview centraal stonden.
 
-Ik heb ook gekeken naar hoe we binnen GitHub samenwerken, bijvoorbeeld via pull-verzoeken. De volgende stap is dit in de team wiki te zetten, hiervoor plannen we nog een meeting in samen met het hele team, zodat iedereen het duidelijk vind.
+De test bestond uit:
 
-**Bewijs:**
+- het laten uitvoeren van een aantal taken door een gebruiker
+- het observeren van het gedrag tijdens deze taken
+- het stellen van gerichte vragen achteraf
 
-## Taak 5 – Technisch onderzoek naar matching en filtering (ListJS)
+### 2. Testopzet
 
-Een belangrijk onderdeel van het project is het matchen van gebruikers. Daarom heb ik onderzoek gedaan naar hoe we gebruikersgegevens kunnen vergelijken en deze kunnen gebruiken om relevante matches te vinden.
+De gebruiker kreeg de volgende taken:
 
-Ik heb verschillende methoden voor het verwerken en vergelijken van gegevens onderzocht, en hoe we dit kunnen vertalen naar een logische matchingfunctionaliteit. Ook heb ik onderzocht hoe gebruikers filters kunnen toepassen om gerichtere resultaten te krijgen.
+- een match zoeken op basis van voorkeuren
+- filters gebruiken om resultaten te verfijnen
+- beoordelen of de getoonde matches relevant zijn
 
-Tijdens dit onderzoek heb ik ook rekening gehouden met de prestaties. Het is belangrijk dat het systeem snel reageert en dat de gebruiker niet hoeft te wachten op resultaten. Daarom heb ik gekeken naar efficiënte manieren om gegevens te verwerken en op te halen.
+Tijdens de test heb ik gelet op:
 
-**Bewijs:**
+- hoe snel de gebruiker de juiste functies vindt
+- of de filtering logisch wordt begrepen
+- of de gebruiker begrijpt waarom bepaalde resultaten zichtbaar zijn
 
-## Taak 6 – Onderzoek naar performance en toegankelijkheid
+### 3. Resultaten
 
-Naast functionaliteit heb ik ook aandacht besteed aan performance en toegankelijkheid. Ik heb onderzocht hoe we ervoor kunnen zorgen/controleren dat de applicatie snel laadt en gebruiksvriendelijk is voor een breed publiek.
+Uit de test kwamen de volgende inzichten naar voren:
 
-Ik heb verschillende tools gebruikt om inzicht te krijgen in performance en duurzaamheid, en heb technieken zoals bestandscompressie en -optimalisatie onderzocht. Ook heb ik gekeken hoe we afbeeldingen efficiënt kunnen verwerken, zodat ze de laadtijden niet negatief beïnvloeden (uploaden/afbeeldingen).
+- gebruiker raakte in de war bij de filteropties
+- gebruikers verwachten dat filters aansluiten op de zichtbare matches
+- duidelijke en beperkte filteropties werken beter dan een uitgebreide lijst
 
-**Bewijs:**
+### 4. Verwerking van feedback
+
+Op basis van deze inzichten en de validatie vanuit het team heb ik de filtering aangepast. In plaats van alle mogelijke filteropties te tonen, worden nu alleen filters weergegeven die gebaseerd zijn op de gematchte gebruikers.
+
+Hierdoor:
+
+- blijven filteropties relevant
+- wordt de interface overzichtelijker
+- sluit de filtering beter aan op de verwachtingen van de gebruiker
+
+### 5. Conclusie
+
+Deze evaluatie bevestigde dat mijn ontwerpkeuze voor filtering binnen gematchte gebruikers beter aansluit bij de gebruikersbehoefte. In de toekomst zou ik:
+
+- meerdere gebruikers testen voor betere en betrouwbaardere resultaten
+- een meer gestructureerde evaluatie toepassen
+- gedetailleerde data (bijvoorbeeld tijd tot taakafronding) meenemen
+
+## Kwaliteit: toegankelijkheid en performance
+
+Tijdens het ontwikkelen van de functionaliteit heb ik ook gekeken naar de kwaliteit van de website op het gebied van performance en toegankelijkheid.
+
+### Toegankelijkheid
+
+Bij het bouwen van de interface heb ik rekening gehouden met basisprincipes van toegankelijkheid en WCAG-richtlijnen. Dit heb ik samen met mijn team besproken, waarbij ik uiteindelijk ook standaarden had gemaakt die iedereen kon volgen.
+
+Ik heb hierbij gelet op:
+
+- een duidelijke en semantische HTML-structuur
+- het gebruik van juiste headings en elementen
+- voldoende kleurcontrast tussen tekst en achtergrond
+- een overzichtelijke en consistente layout (vanuit het Figma-ontwerp)
+
+Dit zorgt ervoor dat de website beter leesbaar en bruikbaar is voor verschillende soorten gebruikers.
+
+### Performance
+
+Tijdens het project heb ik nagedacht over performance, met name in relatie tot schaalbaarheid. Naarmate er meer gebruikers en data in de applicatie komen, kan het laden van matches en filtering langer duren.
+
+Daarom heb ik gebrainstormd over mogelijke verbeteringen, zoals:
+
+- het optimaliseren van data-ophaalmomenten
+- het beperken van onnodige rendering
+- het toevoegen van een laadscherm of loading state
+
+Een laadscherm kan bijvoorbeeld duidelijk maken dat data nog wordt geladen, waardoor de gebruikerservaring beter blijft, zelfs als de laadtijd toeneemt.
+
+Dit is een mogelijke vervolgstap voor verdere optimalisatie van de website.
+
+**Link schets**
+
+## Feedback en ontwikkeling
+
+Tijdens het project heb ik verschillende feedbackgesprekken gehad waarin ik actief vragen stelde en feedback teruggaf. Door deze feedbackmomenten ben ik mij bewuster geworden van het belang van communicatie binnen een team en hoe dit een directe invloed heeft op het eindresultaat.
+
+### Feedbacksessies GitHub (Ivo Nijhuis en team)
+
+#### Voorbereiding (vragen):
+- Is onze huidige communicatie via Trello voldoende?
+- Hoe kan ik mijn werk en voortgang beter zichtbaar maken binnen het team?
+- Is de structuur van onze GitHub (wiki, README, projecten) duidelijk genoeg?
+- Hoe kunnen we onze samenwerking beter organiseren?
+
+Tijdens deze feedbacksessie kregen we te horen dat onze communicatie via Trello goed was opgezet, maar dat de zichtbaarheid binnen het project vanuit de docent beter via GitHub kon verlopen. Op basis hiervan heb ik een GitHub Project board ingericht, zodat de voortgang centraler en transparanter werd. Ook heb ik met het team besproken hoe we dit het beste en duidelijkst konden neerzetten, zoals met labels, titels en beschrijvingen.
+
+Daarnaast werd aangegeven dat de teamwiki uitgebreider en consistenter moest worden bijgehouden, inclusief de koppeling met de persoonlijke wiki. Ik heb dit direct opgepakt door de structuur van de wiki te verbeteren en deze overzichtelijker en actueler te maken.
+
+Ook de README en de algemene GitHub-structuur konden duidelijker. Samen met Jay en Tess heb ik daarom standaarden opgesteld, zoals richtlijnen voor ESLint en pull requests, zodat iedereen binnen het team volgens dezelfde werkwijze werkte.
+
+### Feedbacksessies codekwaliteit en werkwijze
+
+#### Voorbereiding (vragen):
+- Waar moeten we nog op letten?
+- Zijn mijn pull requests duidelijk en overzichtelijk genoeg voor het team?
+- Hoe kunnen we als team consistent werken in GitHub?
+
+Tijdens deze sessie kregen we de feedback dat we niet alleen moeten focussen op het schrijven van code, maar ook aandacht moeten besteden aan performance en security bij onze functionaliteiten. Dit heeft mij bewuster gemaakt van het belang van de kwaliteit van mijn code en dat het niet alleen om code schrijven gaat, maar ook om het gebruik ervan door de eindgebruiker.
+
+Ik heb dit toegepast door mijn code kritischer te bekijken en te controleren op mogelijke kwetsbaarheden, zoals het valideren van zoekopdrachten. Daarnaast heb ik mijn pull requests verbeterd door gebruik te maken van labels, duidelijke beschrijvingen en een gestructureerde opzet. Deze werkwijze heb ik ook gedeeld met het team om meer consistentie aan te brengen binnen het project.
+
+### Feedbacksessie persoonlijke wiki (Sonja Rouwhorst)
+
+#### Voorbereiding (vragen):
+- Is de opbouw van mijn persoonlijke wiki logisch en duidelijk?
+- Kan ik mijn wiki goed gebruiken voor mijn design rationale?
+- Wat mis ik nog om mijn persoonlijke ontwikkeling goed te laten zien?
+
+Tijdens een feedbacksessie met Sonja kreeg ik terug dat mijn persoonlijke wiki, opgebouwd per taak, een goede basis was en goed gebruikt kan worden voor mijn design rationale.
+
+Wel werd benadrukt dat ik mijn reflectie verder moest uitwerken en de wiki vollediger moest invullen. De persoonlijke wiki is namelijk het centrale document waarin mijn ontwikkeling en onderbouwing samenkomen.
+
+Op basis van deze feedback ben ik mijn reflectie verder gaan uitwerken en heb ik mijn wiki aangevuld met inhoud, zodat deze beter aansluit op de beoordelingscriteria.
+
+## Hulpvragen en samenwerking
+
+Tijdens het project heb ik actief hulp gevraagd bij technische vraagstukken en deze ook concreet toegepast in mijn werk.
+
+Bij het maken van de matchmaking liep ik tegen het probleem aan dat bepaalde data, zoals talen, niet werden opgehaald. Mijn vraag hierbij was hoe ik ervoor kon zorgen dat alle benodigde gebruikersdata volledig en correct beschikbaar was voor de matchmaking. Ik heb dit besproken met Jay, die aangaf dat het mogelijk lag aan de manier waarop de data werd opgehaald of opgeslagen. Naar aanleiding hiervan ben ik zelf verder gaan onderzoeken en ontdekte ik dat het probleem lag bij het registratieproces: de data werd alleen in de sessie opgeslagen en niet in de MongoDB-database. Ik heb dit opgelost door de voorkeuren correct op te slaan in de backend en heb vervolgens een pull request aangemaakt om het te laten controleren.
+
+Daarnaast liep ik bij het filteren met ListJS vast. Omdat gebruikers direct gematcht werden, was het onduidelijk hoe filtering logisch toegepast moest worden, aangezien elke gebruiker andere preferenties heeft. Mijn vraag was hoe ik een filtersysteem kon opzetten dat zowel logisch als gebruiksvriendelijk is. Ik heb dit besproken met mijn team en verschillende opties overwogen, zoals het tonen van alle gebruikers of alleen werken met de voorkeuren van de huidige gebruiker. Beide opties bleken nadelen te hebben. Uiteindelijk heb ik ervoor gekozen om de filters te baseren op de voorkeuren van de gematchte gebruikers. Hierdoor blijven de filteropties relevant en overzichtelijk en sluit het beter aan op de matchmaking.
+
+Naast het vragen om hulp heb ik ook actief bijgedragen aan het team door anderen te ondersteunen. Ik hielp teamleden bij HTML en CSS en bij het structureren van code. Daarnaast heb ik regelmatig code reviews gevraagd en gegeven om de kwaliteit van het werk te waarborgen. Deze rolwisseling tussen hulp vragen en hulp bieden heeft voor mij de samenwerking versterkt en gezorgd voor een efficiënter werkproces en een mooi eindresultaat.
+
+## Mijn bijdrage aan het teamproces
+
+Ik heb een actieve rol gespeeld bij het organiseren en structureren van het project. Aan het begin van het project heb ik de planning in Trello en GitHub opgezet, waarbij ik een duidelijk overzicht van taken en fasen heb gemaakt. Dit gaf het team een duidelijk overzicht en zorgde ervoor dat iedereen wist waar hij of zij mee bezig was.
+
+Daarnaast hebben we regelmatig meet-ups gepland om de voortgang te bespreken. Tijdens deze meet-ups hield ik de taken bij en zorgde ik ervoor dat de volgende stappen duidelijk waren in Trello en Teams.
+
+Ik heb ook bijgedragen aan de structuur binnen GitHub. Ik gebruikte labels en duidelijke beschrijvingen voor pull requests (PR's) en bracht waar nodig aanpassingen aan om ze zo duidelijk mogelijk te maken voor het team.
+
+Door deze aanpak heb ik bijgedragen aan een georganiseerde workflow en een betere samenwerking binnen het team.
+
+## Persoonlijke reflectie op samenwerking
+
+Tijdens dit project heb ik een duidelijke ontwikkeling doorgemaakt in mijn manier van samenwerken binnen een team.
+
+In de beginfase werkte ik voornamelijk zelfstandig en probeerde ik problemen eerst zelf op te lossen. Dit was effectief voor technische stukken, maar had als nadeel dat mijn voortgang minder zichtbaar was voor het team. Hierdoor kwam feedback vaak pas laat en werden keuzes minder gezamenlijk gemaakt, wat het proces minder duidelijk maakte.
+
+Op basis van feedback van mijn team heb ik mijn werkwijze aangepast. Ik ben actiever gaan communiceren over mijn voortgang, zowel tijdens meet-ups als via GitHub. Daarnaast ben ik eerder hulp gaan vragen wanneer ik vastliep, in plaats van te lang zelfstandig door te werken.
+
+Deze verandering zag ik duidelijk binnen de samenwerking van het team:
+
+- mijn werk werd beter afgestemd op dat van anderen
+- feedback kwam eerder en duidelijker, waardoor ik sneller kon bijsturen
+- beslissingen werden meer gezamenlijk genomen
+
+Een voorbeeld hiervan is het probleem met de matchmakingdata. In plaats van dit volledig zelfstandig te blijven oplossen, heb ik het besproken met een teamgenoot, Jay. Hierdoor kwam ik sneller tot het probleem en kon ik een betere oplossing doorzetten in de backend.
+
+Wat ik uit deze ervaring meeneem, is dat samenwerking draait om zichtbaarheid, communicatie en het betrekken van anderen. In toekomstige projecten zal ik vanaf het begin mijn voortgang actief delen in meet-ups en eerder hulp inschakelen om efficiënter te werken.
+
+## Persoonlijke reflectie op samenwerking
+
+### Wat was mijn rol?
+
+Binnen het team had ik de rol van organisator en developer. Ik was verantwoordelijk voor het aanbrengen van structuur binnen het project, zoals de planning in Trello en GitHub en het onderhouden van de teamwiki. Daarnaast droeg ik bij aan de technische kant van de website, met name op het gebied van matchmaking en filtering.
+
+Ik zorgde ervoor dat het team niet alleen aan functionaliteiten werkte, maar dit ook deed volgens een duidelijke en consistente werkwijze. Op die manier droeg ik bij aan een efficiënte samenwerking en een goed eindresultaat.
+
+### Hoe vroeg ik om hulp?
+
+In het begin probeerde ik problemen vooral zelf op te lossen. Hierdoor duurde het soms langer voordat ik tot een oplossing kwam en was mijn werk minder zichtbaar voor het team. Later in het project ben ik sneller hulp gaan vragen. Vooral bij problemen waarbij meerdere oplossingen mogelijk waren, heb ik dit besproken met mijn team.
+
+### Voorbeelden
+
+- Bij het matchmakingprobleem heb ik hulp gevraagd, waardoor ik erachter kwam dat het probleem in de backend zat
+- Bij het filteren met ListJS heb ik samen met het team en buitenaf gekeken naar de beste oplossing
+
+### Wat heb ik geleerd?
+
+- samen ontwerpen betekent dat je niet alles alleen doet, maar samen keuzes maakt
+- hulp vragen zorgt ervoor dat je sneller en beter tot een oplossing komt
+- het is belangrijk om je werk zichtbaar te maken voor je team en docent
+
+### Wat neem ik mee?
+
+- mijn werk eerder delen met het team
+- sneller hulp vragen als ik vastloop
+- blijven overleggen om samen tot betere oplossingen te komen
 
 ## Eigen ontwikkeling
 
-## Bronnenlijst
+Tijdens dit project heb ik me op verschillende vlakken verder ontwikkeld.
+
+Op technisch vlak (backend) heb ik een beter inzicht gekregen in hoe gegevens binnen een applicatie werken en hoe belangrijk het is dat deze correct worden opgeslagen en verwerkt.
+
+Wat samenwerking betreft, heb ik geleerd hoe belangrijk communicatie, feedback en openheid binnen een team zijn.
+
+Ik heb ook mijn vaardigheden op het gebied van projectmanagement ontwikkeld door structuur aan te brengen in planning, documentatie en samenwerking. Niet alleen in Trello, maar ook in GitHub.
+
+Ik zal deze combinatie van technische en georganiseerde ontwikkeling zeker toepassen in toekomstige projecten.
