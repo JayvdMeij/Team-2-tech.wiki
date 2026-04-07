@@ -22,7 +22,7 @@ Waar ben je trots op? Dat dit wel werkte. Dat de afbeelding naar de database wer
 
 Hoe heb je problemen opgelost? Ik heb de npm site voor Multer 20 keer door gelezen en het aan copilot Study & Learn gevraagd en veel daar doorgevraagd op de storage. Dit had mij geholpen en nu begrijp ik hoe ik dit moet toepassen. Het goed krijgen van de indeling heb ik ook nieuw moeten leren, want ik had nog nooit met grid gewerkt. Ik was er niet tijdens blok 2. Dit bleek makkelijk, maar frustrerend te zijn door overlappende classes of een grid die niet op zijn plek wilde staan. 
 
-##Reflectie Week 6 
+## Reflectie Week 6 
 
 Wat ging er goed? Ik heb de originele website met VEEL moeite toegevoegd aan de echte matching website. Ik had het eerst gekopieerd van mijn originele code (css, js en ejs), maar dit flopte meteen. Ik heb dit uiteindelijk goed weten te coderen door classes aan te passen, classes die al bestonden te gebruiken voor de buttons en gekeken naar de backend Javascript die er al in stond om dit ook weer werkend te krijgen. Het was een stuk anders dan hoe ik het zelf had gedaan, maar ik kon me er goed op toepassen. 
 
@@ -32,7 +32,7 @@ Wat ging er goed? Ik heb de originele website met VEEL moeite toegevoegd aan de 
 
 Hoe heb je problemen opgelost? Gekeken naar de code die er al stond en dit vergeleken met mijn code om het zo compatibel te maken met mijn kant van de site. Ook heb ik aan copilot gevraagd waarom er bepaalde code werd gebruikt in plaats van mijn code en dit werd weer goed uitgelegd. 
 
-##Reflectie Week 7 
+## Reflectie Week 7 
 
 Wat ging er goed? De bijwerkingspagina was bijna af aan het einde van de week. Ik had het voor elkaar gekregen om de gebruikersnaam en je biografie aan te passen. Dit was best simpel, maar de banner en profielfoto waren wat lastiger. Ik moest om dit goe te laten verlopen: 1. Dezelfde lay-out gebruiken als de dashboard pagina, 2. Geen lelijke knoppen tonen zoals [Upload file], 3. De gebruiker laten weten dat het klikbaar is een aan te passen. Ik had van de biografie uiteindelijk een textarea box gemaakt en ikzelf wist niet dat die er was tot nu en weet ook niet hoe ik dit nog niet wist. De thumbnail en de profielfoto koste wat tijd om eroverheen te zetten en heb ik uiteindelijk ook een hover style gegeven. 
 
@@ -80,7 +80,7 @@ Hoe heb je problemen opgelost? Ik heb hulp gevraagd en met wat frontend js opgel
 
  
 
-##Reflectie Week 8 
+## Reflectie Week 8 
 
 Wat ging er goed? Ik heb eindelijk de tags en de biografie werkent gekregen en een mooie vorm gegeven. Ik heb een extra JS bestand toegevoegd voor de tags. Hiermee maak ik de knoppen klikbaar en hier heb ik hun functies in gezet. Hierin wordt er per toegevoegde tag een nieuwe div aangemaakt met een class die een soort pill maakt om de tag mooi te laten zien. Hierin heb ik ook nog een remove tag gezet. De .tag-pill die het dichstbij de x zit wordt dan geselecteerd. Hierna wordt deze optie weer terug gezet tussen een van de opties die je kan kiezen voor de specifieke tag. 
 
