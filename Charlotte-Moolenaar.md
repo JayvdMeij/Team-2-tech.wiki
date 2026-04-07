@@ -21,6 +21,11 @@ Binnen het team had ik vooral de rol van organisator en developer (frontend en b
 
 <img width="1080" alt="trello board team" src="https://github.com/user-attachments/assets/2cfd9fdd-63a5-4dc1-a78c-7eaa9a4d62ff" />
 
+<img width="1080" alt="github board" src="https://github.com/user-attachments/assets/db666003-ca1c-4335-a740-e09635aa4e3f" />
+
+<img width="1080" alt="team-wiki github" src="https://github.com/user-attachments/assets/47776724-0ef5-4092-91cf-14ad7b46db1e" />
+
+
 ### Aan de technische kant werkte ik aan:
 - de matchmaking-functionaliteit
 - het opzetten en verbeteren van filtering met ListJS
@@ -43,6 +48,8 @@ De doelgroep bestaat uit gamers die op zoek zijn naar andere spelers met vergeli
 
 Deze uitgangspunten hebben richting gegeven aan mijn keuzes tijdens het ontwerpen en maken van de matchmaking en filtering.
 
+<img width="1080" alt="gebruikersbelangen team-wiki" src="https://github.com/user-attachments/assets/3d3e4deb-d55f-458c-8e5e-506339470123" />
+
 ## Technische aanpak en inzichten
 
 Tijdens het project heb ik gewerkt met verschillende manieren van data verwerken. In eerste instantie heb ik geprobeerd om data op te halen via JSON. Dit was de eerste stap, zodat ik wist welke data ik nodig had, hoe het vergelijken ervan werkte en hoe het eruit kwam te zien. Later ben ik overgestapt naar MongoDB om echte gebruikersgegevens te laten matchen.
@@ -57,6 +64,11 @@ Ik heb onderzocht:
 
 Een belangrijk inzicht was dat de matchmaking alleen goed werkt wanneer alle gebruikersdata volledig en correct in de database staat. Dit werd duidelijk toen bleek dat bepaalde gegevens alleen in de sessie stonden en daardoor niet beschikbaar waren voor matching.
 
+<img width="1080" alt="matching page json gebruikersdata" src="https://github.com/user-attachments/assets/fc085515-a095-48eb-a1da-29413eab12b9" />
+
+<img width="1080" alt="matching pagina styling verbeterd" src="https://github.com/user-attachments/assets/87ef58bc-c393-4f06-b16f-3e32ab7a6a4c" />
+
+
 ## Ontwerpkeuzes en uitwerking
 
 Tijdens het ontwerpen van de matchmaking en filtering heb ik verschillende opties overwogen. Vooral bij filtering liep ik tegen een belangrijk probleem aan: gebruikers werden al vooraf gematcht, waardoor een standaardfiltersysteem niet logisch werkte.
@@ -70,6 +82,8 @@ Ik heb verschillende richtingen bekeken:
 De eerste optie zorgde voor te veel irrelevante keuzes. De tweede optie sloot niet altijd aan op de resultaten. Op basis hiervan en de brainstormsessie die ik samen met het team had, heb ik gekozen voor filtering op basis van de tags van de gematchte gebruikers. Hierdoor blijven de filteropties relevant en overzichtelijk.
 
 Deze keuze heb ik technisch uitgewerkt met ListJS, waarbij de filtering wordt gemaakt op de zichtbare matches.
+
+<img width="1080" alt="matching-pagina filtering" src="https://github.com/user-attachments/assets/2790caf2-7910-4141-a3e8-48bf7c1419cb" />
 
 ## Testen en verbeteren
 
@@ -142,6 +156,10 @@ Ik heb hierbij gelet op:
 
 Dit zorgt ervoor dat de website beter leesbaar en bruikbaar is voor verschillende soorten gebruikers.
 
+<img width="1080" alt="code HTML/CSS structuur" src="https://github.com/user-attachments/assets/6799c147-a4d9-4838-81ec-a4ffa9d23b41" />
+
+<img width="1080" alt="kleur contrast test" src="https://github.com/user-attachments/assets/8bc748d5-1576-400f-af21-2a9dc3613097" />
+
 ### Performance
 
 Tijdens het project heb ik nagedacht over performance, met name in relatie tot schaalbaarheid. Naarmate er meer gebruikers en data in de applicatie komen, kan het laden van matches en filtering langer duren.
@@ -156,7 +174,7 @@ Een laadscherm kan bijvoorbeeld duidelijk maken dat data nog wordt geladen, waar
 
 Dit is een mogelijke vervolgstap voor verdere optimalisatie van de website.
 
-**Link schets**
+<img width="1080" alt="laadscherm schets flow" src="https://github.com/user-attachments/assets/d960a270-2430-48cb-937f-6c2cadca2976" />
 
 ## Feedback en ontwikkeling
 
@@ -172,9 +190,15 @@ Tijdens het project heb ik verschillende feedbackgesprekken gehad waarin ik acti
 
 Tijdens deze feedbacksessie kregen we te horen dat onze communicatie via Trello goed was opgezet, maar dat de zichtbaarheid binnen het project vanuit de docent beter via GitHub kon verlopen. Op basis hiervan heb ik een GitHub Project board ingericht, zodat de voortgang centraler en transparanter werd. Ook heb ik met het team besproken hoe we dit het beste en duidelijkst konden neerzetten, zoals met labels, titels en beschrijvingen.
 
+<img width="1080" alt="github board" src="https://github.com/user-attachments/assets/2e195fa5-8a81-40f8-b5b2-b9159bc4b326" />
+
 Daarnaast werd aangegeven dat de teamwiki uitgebreider en consistenter moest worden bijgehouden, inclusief de koppeling met de persoonlijke wiki. Ik heb dit direct opgepakt door de structuur van de wiki te verbeteren en deze overzichtelijker en actueler te maken.
 
+<img width="1080" alt="team-wiki structuur" src="https://github.com/user-attachments/assets/e407a431-517d-4734-bb49-b6b958bb7fe5" />
+
 Ook de README en de algemene GitHub-structuur konden duidelijker. Samen met Jay en Tess heb ik daarom standaarden opgesteld, zoals richtlijnen voor ESLint en pull requests, zodat iedereen binnen het team volgens dezelfde werkwijze werkte.
+
+<img width="1080" alt="github team-wiki standaarden" src="https://github.com/user-attachments/assets/4f8baa8a-c2c3-463a-8ceb-f2b16d6030a5" />
 
 ### Feedbacksessies codekwaliteit en werkwijze
 
@@ -187,6 +211,8 @@ Tijdens deze sessie kregen we de feedback dat we niet alleen moeten focussen op 
 
 Ik heb dit toegepast door mijn code kritischer te bekijken en te controleren op mogelijke kwetsbaarheden, zoals het valideren van zoekopdrachten. Daarnaast heb ik mijn pull requests verbeterd door gebruik te maken van labels, duidelijke beschrijvingen en een gestructureerde opzet. Deze werkwijze heb ik ook gedeeld met het team om meer consistentie aan te brengen binnen het project.
 
+<img width="1080" alt="Github PR door Charlotte voorbeeld" src="https://github.com/user-attachments/assets/6dd89dfd-d3d8-4180-bc7e-e33f3ce19a7b" />
+
 ### Feedbacksessie persoonlijke wiki (Sonja Rouwhorst)
 
 #### Voorbereiding (vragen):
@@ -195,6 +221,8 @@ Ik heb dit toegepast door mijn code kritischer te bekijken en te controleren op 
 - Wat mis ik nog om mijn persoonlijke ontwikkeling goed te laten zien?
 
 Tijdens een feedbacksessie met Sonja kreeg ik terug dat mijn persoonlijke wiki, opgebouwd per taak, een goede basis was en goed gebruikt kan worden voor mijn design rationale.
+
+<img width="1080" alt="Versie 1 persoonlijke wiki Charlotte" src="https://github.com/user-attachments/assets/e4586196-8cce-4465-8a51-ab1cadaaae3f" />
 
 Wel werd benadrukt dat ik mijn reflectie verder moest uitwerken en de wiki vollediger moest invullen. De persoonlijke wiki is namelijk het centrale document waarin mijn ontwikkeling en onderbouwing samenkomen.
 
@@ -206,7 +234,11 @@ Tijdens het project heb ik actief hulp gevraagd bij technische vraagstukken en d
 
 Bij het maken van de matchmaking liep ik tegen het probleem aan dat bepaalde data, zoals talen, niet werden opgehaald. Mijn vraag hierbij was hoe ik ervoor kon zorgen dat alle benodigde gebruikersdata volledig en correct beschikbaar was voor de matchmaking. Ik heb dit besproken met Jay, die aangaf dat het mogelijk lag aan de manier waarop de data werd opgehaald of opgeslagen. Naar aanleiding hiervan ben ik zelf verder gaan onderzoeken en ontdekte ik dat het probleem lag bij het registratieproces: de data werd alleen in de sessie opgeslagen en niet in de MongoDB-database. Ik heb dit opgelost door de voorkeuren correct op te slaan in de backend en heb vervolgens een pull request aangemaakt om het te laten controleren.
 
+<img width="1080" alt="code voorbeeld probleem data gebruikers" src="https://github.com/user-attachments/assets/f0443295-9884-44bc-a0a6-f7b519f9acf0" />
+
 Daarnaast liep ik bij het filteren met ListJS vast. Omdat gebruikers direct gematcht werden, was het onduidelijk hoe filtering logisch toegepast moest worden, aangezien elke gebruiker andere preferenties heeft. Mijn vraag was hoe ik een filtersysteem kon opzetten dat zowel logisch als gebruiksvriendelijk is. Ik heb dit besproken met mijn team en verschillende opties overwogen, zoals het tonen van alle gebruikers of alleen werken met de voorkeuren van de huidige gebruiker. Beide opties bleken nadelen te hebben. Uiteindelijk heb ik ervoor gekozen om de filters te baseren op de voorkeuren van de gematchte gebruikers. Hierdoor blijven de filteropties relevant en overzichtelijk en sluit het beter aan op de matchmaking.
+
+<img width="1080" alt="Matching-pagina" src="https://github.com/user-attachments/assets/bb300286-9812-4aab-9628-5d975d869122" />
 
 Naast het vragen om hulp heb ik ook actief bijgedragen aan het team door anderen te ondersteunen. Ik hielp teamleden bij HTML en CSS en bij het structureren van code. Daarnaast heb ik regelmatig code reviews gevraagd en gegeven om de kwaliteit van het werk te waarborgen. Deze rolwisseling tussen hulp vragen en hulp bieden heeft voor mij de samenwerking versterkt en gezorgd voor een efficiënter werkproces en een mooi eindresultaat.
 
@@ -217,6 +249,8 @@ Ik heb een actieve rol gespeeld bij het organiseren en structureren van het proj
 Daarnaast hebben we regelmatig meet-ups gepland om de voortgang te bespreken. Tijdens deze meet-ups hield ik de taken bij en zorgde ik ervoor dat de volgende stappen duidelijk waren in Trello en Teams.
 
 Ik heb ook bijgedragen aan de structuur binnen GitHub. Ik gebruikte labels en duidelijke beschrijvingen voor pull requests (PR's) en bracht waar nodig aanpassingen aan om ze zo duidelijk mogelijk te maken voor het team.
+
+<img width="1080" alt="Pull requests Charlotte" src="https://github.com/user-attachments/assets/15e0ac64-3053-4a8b-83ab-f1ec551ffdd9" />
 
 Door deze aanpak heb ik bijgedragen aan een georganiseerde workflow en een betere samenwerking binnen het team.
 
