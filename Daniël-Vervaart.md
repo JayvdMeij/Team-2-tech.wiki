@@ -1,110 +1,161 @@
- 
+# Reflectie Project Matching Website
 
-# Week 4 Voortgang na het maken van de groepjes en concept fase. 
+## Inleiding
 
-Ik ben begonnen met het maken van een gebruikersprofiel in mijn eigen vsc bestand. Tot nu toe heb ik het inloggen simpel in elkaar gezet en ben ik nog bezig met de gegevens te wijzigen in de database. 
+Tijdens dit project heb ik gewerkt aan het ontwikkelen van het gebruikersdashboard voor onze matching website. Hierbij heb ik zowel frontend als backend geprogrammeerd. Het project begon vanuit een conceptfase waarna ik verschillende onderdelen van het dashboard ben gaan ontwerpen, programmeren en later ook weer verbeteren. Tijdens het project heb ik veel geleerd over databases, gebruikersprofielen in een database, backend JavaScript, CSS Grid, file uploads met Multer en samenwerken binnen een nieuw team.
 
-## Reflectie Week 5 
+Voor mij was dit project erg leerzaam, omdat ik nog weinig ervaring had met backend, ook niet heel veel ervaring had met frontend en met het delen van code over github. Hierdoor moest ik niet alleen nieuwe programmeertechnieken leren, maar ook leren omgaan met code van anderen en hun programmeerstandaarden. Ondanks de moeilijkheden heb ik veel vooruitgang gemaakt en technieken geleerd die ik later goed kan gebruiken tijdens mijn stage, toekomstige schoolprojecten en mijn eigen portfolio website.
 
-Ik kan de gegevens updaten, alleen ik ben niet blij met hoe de pagina's eruit zien dus ik heb compleet nieuwe pagina's gemaakt waarin ik multer ook toepas om een profielfoto te uploaden. Ik heb dit goed toegepast in mijn code, maar moet de storage nog fixen om het compleet werkend te maken. Ik ben ook begonnen met de css van het concept na te maken. Groep 1, Gegroepeerd object 
+---
 
-Ook had ik nog extra wijzigingen pagina's toegevoegd. Ik heb een profiel wijzigingen, persoonelijke gegevens wijzigingen en een prive gegevens wijzigingen pagina gemaakt. Alleen moet ik deze nog helemaal werkend maken 
+## Ontwikkeling van het Dashboard
 
- 
+Ik ben begonnen met het bouwen van het gebruikersprofiel. Eerst heb ik gewerkt aan een simpel inlogsysteem en daarna ben ik begonnen met het opslaan en aanpassen van gebruikersgegevens in de database. Tijdens dit proces merkte ik dat backend coderen lastiger was dan frontend. Bij frontend zie je vaak direct resultaat, terwijl backend veel testen, debuggen en controleren nodig heeft voordat iets goed werkt of je moet geluk hebben en dan werkt het in een keer.
 
-Wat vond je lastig? Ik had problemen met het focussen op 1 onderwerp. Hierdoor ging alles een klein stukje elke keer vooruit en maakte ik niet de optimale voortgang. 
+Een groot onderdeel van mijn project was het ontwikkelen van verschillende dashboard pagina’s. Ik had het idee om meerdere wijzigingspagina’s te maken waarmee gebruikers hun gegevens konden aanpassen. Hieronder vielen:
 
-Wat ging er goed? Multer werkte bijna nu en ik had het voor elkaar gekregen om een backup afbeelding toe te voegen. De data werd ook opgeslagen en de wijzigingen werden in met 
+* Een profiel wijzigingspagina
+* Een pagina voor persoonlijke gegevens
+* Een pagina voor privégegevens
 
- Wat kon er beter? Het toevoegen van Multer. Het werkte eerst perfect, maar had later in de website problemen mee waardoor ik het moest aanpassen later in het project. Ik had ook alvast met de huisstijl kunnen werken om al het lettertype en de knoppen goed te krijgen. 
+Daarnaast heb ik gewerkt aan het maken van een dashboard layout die goed aansloot bij het concept van de website. Hiervoor heb ik veel inspiratie gehaald uit dashboards van game-gerelateerde platformen zoals Discord en Steam. Hierdoor kreeg ik een beter beeld van hoe een professioneel dashboard eruit hoort te zien en hoe gebruikers hiermee omgaan.
 
-Waar ben je trots op? Dat dit wel werkte. Dat de afbeelding naar de database werd geupload en dat ik nu wist hoe Multer werkt en de upload en storage variabelen ervan. Deze kunnen mij later goed helpen of bij mijn portfolio website die ik wil maken. 
+---
 
-Hoe heb je problemen opgelost? Ik heb de npm site voor Multer 20 keer door gelezen en het aan copilot Study & Learn gevraagd en veel daar doorgevraagd op de storage. Dit had mij geholpen en nu begrijp ik hoe ik dit moet toepassen. Het goed krijgen van de indeling heb ik ook nieuw moeten leren, want ik had nog nooit met grid gewerkt. Ik was er niet tijdens blok 2. Dit bleek makkelijk, maar frustrerend te zijn door overlappende classes of een grid die niet op zijn plek wilde staan. 
+## Werken met Multer 
 
-## Reflectie Week 6 
+Een belangrijk onderdeel van het dashboard was het uploaden van een profielfoto en een banner. Hiervoor heb ik gewerkt met Multer. Dit was voor mij een nieuwe techniek en in het begin vond ik dit erg lastig toe te passen en te begrijpen.
 
-Wat ging er goed? Ik heb de originele website met VEEL moeite toegevoegd aan de echte matching website. Ik had het eerst gekopieerd van mijn originele code (css, js en ejs), maar dit flopte meteen. Ik heb dit uiteindelijk goed weten te coderen door classes aan te passen, classes die al bestonden te gebruiken voor de buttons en gekeken naar de backend Javascript die er al in stond om dit ook weer werkend te krijgen. Het was een stuk anders dan hoe ik het zelf had gedaan, maar ik kon me er goed op toepassen. 
+Ik kreeg de upload functionaliteit grotendeels werkend, maar liep tegen problemen aan met de storage code en de koppeling met de database. Vooral het begrijpen van upload variabelen en opslaglocaties kostte veel tijd.
 
- Wat kon er beter? Mijn originele code kon wel beter. Ik had te veel beginnersfouten erin zitten en zwakke code voor een groot project en een professionele website. Ik had mijn eigen inlog systeem ook anders gemaakt waardoor de dashboard code niet werkte. Ik had alleen userData = req.body gedaan, maar dit werkte veel beter met alles invidiueel uitgeschreven. 
+Om deze problemen op te lossen heb ik:
 
- Waar ben je trots op? Dat ik het toch nog zoals het concept heb kunnen maken met de juiste layout en style gebruik. En dat de overstap naar rem goed verliep. Ik had zo veel moeten aanpassen dat ik bijna van scrap weer wilde starten. Het werkte, behalve de bijwerkingspagina. Deze ging ik die week daarna maken en volledig kloppend maken. 
+* De npm-documentatie van Multer meerdere keren gelezen
+* GitHub Copilot Study & Learn gebruikt
+* Veel getest met verschillende lijnen code voor de storage 
+* Vragen gesteld over hoe Multer precies werkt
 
-Hoe heb je problemen opgelost? Gekeken naar de code die er al stond en dit vergeleken met mijn code om het zo compatibel te maken met mijn kant van de site. Ook heb ik aan copilot gevraagd waarom er bepaalde code werd gebruikt in plaats van mijn code en dit werd weer goed uitgelegd. 
+Door dit proces begon ik steeds beter te begrijpen hoe je files kan uploaden en deze in een werkende opslag kan krijgen in de backend omgeving. Uiteindelijk lukte het mij om afbeeldingen correct naar de database te uploaden en weer op de website te tonen. Door deze code die ik 5 keer verkeerd had getypt.
+<img width="842" height="203" alt="Screenshot 2026-06-04 at 00 21 34" src="https://github.com/user-attachments/assets/897c34bd-e300-424a-9b54-e3417f792c81" />
 
-## Reflectie Week 7 
+Hierna had ik voor gebruikers zonder een profielfoto een fallback foto toegevoegd en een fallbackbanner. Deze werden geselecteerd als er geen profielfoto was verbonden aan het id van de gebruiker, dus toen ik nog druk bezig was met het debuggen wist ik wel dat er een foto kon komen door deze fallbacks.
+<img width="900" height="288" alt="Screenshot 2026-06-04 at 00 25 09" src="https://github.com/user-attachments/assets/dd882718-f439-4d32-9208-59e39ba7e45c" />
 
-Wat ging er goed? De bijwerkingspagina was bijna af aan het einde van de week. Ik had het voor elkaar gekregen om de gebruikersnaam en je biografie aan te passen. Dit was best simpel, maar de banner en profielfoto waren wat lastiger. Ik moest om dit goe te laten verlopen: 1. Dezelfde lay-out gebruiken als de dashboard pagina, 2. Geen lelijke knoppen tonen zoals [Upload file], 3. De gebruiker laten weten dat het klikbaar is een aan te passen. Ik had van de biografie uiteindelijk een textarea box gemaakt en ikzelf wist niet dat die er was tot nu en weet ook niet hoe ik dit nog niet wist. De thumbnail en de profielfoto koste wat tijd om eroverheen te zetten en heb ik uiteindelijk ook een hover style gegeven. 
+Waar ik trots op ben, is toch dat ik ook een fallback systeem heb toegevoegd. Wanneer een gebruiker geen profielfoto of banner uploadt, wordt automatisch een standaard afbeelding weergegeven. Hierdoor blijft het dashboard er ook nog eens altijd netjes en compleet uitzien.
 
-Wat kon er beter? De code die ik had gemaakt voor het wijzigen van de afbeeldingen. Het werkte eerst perfect dus ik dacht als het werkt moet ik niks aanpassen. Toen heb ik later een class weggehaald waarvan ik dacht dat die niet nodig was. Dit was een grote fout en nu werkte het wijzigen helemaal niet meer, ook toen ik de class terugzette werkte het ineens niet meer. 
+Ook heb ik ervoor gezorgd dat gebruikers niet de standaard lelijke uploadknoppen te zien kregen. In plaats daarvan kon de gebruiker direct op de afbeelding klikken om een nieuwe afbeelding te uploaden. Dit heb ik opgelost met:
 
- Waar ben je trots op? De uiteindelijke layout van het dashboard en de bijwerkingspagina. Deze hadden flink wat tijd een frustraties gekost, maar waren het wel waard. En dit stukje code die de afbeeldingen uit de database pakte en een fallback afbeelding erin zette als je niks had.  
+```html
+ <div class="hover-overlay"><label for="thumbnail">Change</label>
+  <input id="thumbnail" type="file" name="thumbnail" accept="image/*">
+  </div>
+```
 
-De code: <div class="profile-header"> 
+waardoor de hover effecten en de layout netjes bleven werken.
 
- 
+---
 
-<div class="dashboard-thumbnail"> 
+## Frontend, Styling en CSS Grid
 
-<% if (user.thumbnail) { %> 
+Naast backend coderen heb ik veel gewerkt aan de styling van het dashboard. Ik wilde dat het ontwerp goed overeenkwam met het concept van de website. Hiervoor heb ik veel CSS aangepast en meerdere keren de css opnieuw geschreven voor het dashboard.
 
-<img src="/uploads/<%= user.thumbnail %>" alt="Thumbnail" class="profile-thumbnail" /> 
+Een techniek die ik tijdens dit project ook nog moest leren was CSS Grid. Omdat ik tijdens een eerder blok afwezig was geweest had ik hier nog weinig ervaring mee. In het begin vond ik dit frustrerend. Vooral overlappende classes en grids die niet op de juiste plek wilde staan zorgden voor veel problemen.
 
-<% } else { %> 
+Toch ben ik uiteindelijk blij dat ik hiermee heb leren werken. Door veel te oefenen begon ik beter te begrijpen hoe grids werken en hoe je hiermee professionele layouts kunt maken. 
 
-<img src="/images/default-thumbnail.png" alt="Default Thumbnail" class="profile-thumbnail placeholder-thumbnail" /> 
+Ook heb ik gewerkt aan:
 
-<% } %> 
+* Responsive layouts
+* Hover effecten
+* Overgangen naar rem in plaats van pixels
+* Nettere typografie
+* Verbeterde textarea’s voor biografieën
 
-</div> 
+Vooral de biografie heb ik flink verbeterd vergeleken met het eerste prototype van het dashboard. Eerst leek deze erg standaard, maar later gaf ik deze een eigen box, een groter lettertype en een textarea waarmee gebruikers meer tekst konden schrijven en het invoerveld konden vergroten. Hierdoor voelde het al veel professioneler aan.
 
-<div class="dashboard-avatar"> 
+---
 
-<% if (user.avatar) { %> 
+## Problemen en Uitdagingen
 
-<img src="/uploads/<%= user.avatar %>" alt="Avatar" class="profile-avatar" /> 
+Tijdens het project liep ik tegen meerdere problemen aan. Het grootste probleem was mijn focus. Ik werkte vaak aan meerdere onderdelen tegelijk, waardoor alles een klein beetje vooruitging maar niets echt volledig afkwam. Achteraf gezien had ik beter eerst één onderdeel volledig kunnen afronden voordat ik aan iets nieuws begon.
 
-<% } else { %> 
+Ook maakte ik nog veel beginnersfouten in mijn code. Sommige oplossingen waren niet geschikt voor een groot project of een professionele website. Een voorbeeld hiervan was mijn eerste manier van werken met gebruikersdata:
 
-<img src="/images/default-avatar.png" alt="Default Avatar" class="profile-avatar placeholder-avatar" /> 
+```js
+userData = req.body
+```
 
-<% } %> 
+Later leerde ik dat het beter was om alles individueel uit te schrijven en gestructureerder op te bouwen.
 
-</div> 
+Een andere uitdaging was het koppelen van mijn eigen dashboard aan de bestaande matching website van het project. Mijn eerste poging was om simpelweg mijn CSS, JavaScript en EJS bestanden te kopiëren. Dit werkte totaal niet doordat classes conflicteerden en functies stopten met werken.
 
-</div> 
+Ik heb dit uiteindelijk opgelost door:
 
- 
+* Bestaande classes opnieuw te gebruiken
+* Mijn code compatibel te maken met de bestaande structuur
+* Backend code van het project goed te analyseren
+* Mijn eigen code aan te passen aan de programmeerstijl van het team
 
-Hoe heb je problemen opgelost? Ik heb hulp gevraagd en met wat frontend js opgelost. Ik heb een ‘label for=’ om aan te geven dat de file input voor de profielfoto of thumbnail class is. Dit werkt nu en de hover werkt ook nog steeds. 
+Daarnaast maakte ik soms fouten door onderdelen te verwijderen waarvan ik dacht dat ze niet meer nodig waren. Een voorbeeld hiervan was een class die nodig bleek te zijn voor het uploaden van afbeeldingen. Nadat ik deze verwijderde werkte de hele upload functie ineens niet meer.
 
- 
+Ook de tags functionaliteit zorgde voor problemen. Eerst werd “playstyles” opgeslagen in de database terwijl de database “playstyle” verwachtte. Hierdoor moest ik later meerdere onderdelen aanpassen.
 
-## Reflectie Week 8 
+Deze problemen heb ik opgelost door:
 
-Wat ging er goed? Ik heb eindelijk de tags en de biografie werkent gekregen en een mooie vorm gegeven. Ik heb een extra JS bestand toegevoegd voor de tags. Hiermee maak ik de knoppen klikbaar en hier heb ik hun functies in gezet. Hierin wordt er per toegevoegde tag een nieuwe div aangemaakt met een class die een soort pill maakt om de tag mooi te laten zien. Hierin heb ik ook nog een remove tag gezet. De .tag-pill die het dichstbij de x zit wordt dan geselecteerd. Hierna wordt deze optie weer terug gezet tussen een van de opties die je kan kiezen voor de specifieke tag. 
+* Mijn code beter te controleren
+* AI om uitleg te vragen
+* Bestaande code te vergelijken
+* Veel te testen en debuggen
 
-De bio heb ik ook aangepast, zodat het niet lijkt alsof het altijd al bij die site hoorde. Het heeft nu zijn eigen box en een iets groter lettertype. Deze is nu ook beter aan te passen door een textarea. Hierdoor kan je veel meer schrijven en kan je hem ook uitrekken in het edit menu. 
+---
 
-Wat kon er beter? Hoe snel het in elkaar gezet is kon wel een heel stuk sneller, maar dit is mijn eerste keer met backend werken en alles was best nieuw. 
+## Tags en Interactieve Functionaliteiten
 
-Waar ben je trots op? De tags. Ze werken nu perfect en je kan nu uit de voorgestelde tags kiezen of een nieuwe aanmaken. Hoe heb je problemen opgelost? Ik heb de code bekeken op fouten, door ai laten na kijken en fouten laten uitleggen om ze te voorkomen. Zoals met de tags toevoegen. Hij voegde eerst "playstyles" toe aan de database terwijl het "playstyle" is in de database. Hier kwam ik iets te laat achter en toen moest ik alles veranderen. 
+Een onderdeel waar ik erg trots op ben, zijn de tags. Hiervoor heb ik een apart JavaScript bestand gemaakt waarmee gebruikers tags konden toevoegen en verwijderen.
 
-### Before en after van week 8: 
+Wanneer een gebruiker een tag toevoegde:
 
- 
-<img width="1479" height="719" alt="Screenshot 2026-03-24 at 14 00 18" src="https://github.com/user-attachments/assets/0f7cd1e0-d7e2-4213-b8f0-02cb9abd29a4" />
-<img width="872" height="499" alt="Screenshot 2026-03-31 at 12 55 48" src="https://github.com/user-attachments/assets/15d31317-0ce4-45a1-b313-f821368067b8" />
+* Werd automatisch een nieuwe div aangemaakt
+* Kreeg deze een “tag-pill” layout
+* Verscheen een verwijderknop
 
+Wanneer een tag verwijderd werd, kwam deze automatisch terug tussen de beschikbare opties.
 
- 
+Deze functionaliteit werkte uiteindelijk volledig en gaf het dashboard veel meer interactie. Ook kon de gebruiker kiezen uit bestaande tags of zelf nieuwe toevoegen.
 
- 
+Ik had graag nog een uitgebreider custom tag systeem willen maken waarbij gebruikers volledig eigen tags konden opslaan in de database met een nog professionelere vormgeving.
 
-## Bronnen 
+---
 
-Copilot.com (voor hulp met het uitleggen van hoe de code werkt) 
+## Samenwerking binnen het Team
 
-Npmjs.com (voor refrenties van de code en uitleg voor de extenties) 
+Tijdens dit project heb ik ook veel geleerd over samenwerken binnen een team. In het begin vond ik dit lastig omdat ik niet in mijn eerste keuze van groep terechtkwam. Hierdoor was ik in het begin minder aanwezig in gesprekken.
 
-W3schools.com (Voor het opfrissen van mijn code kennis aan het begin van het blok) 
+Later heb ik mij hier beter op aangepast. Ik stelde vragen wanneer dat nodig was, hielp teamgenoten wanneer zij hulp nodig hadden en leverde het werk op dat van mij verwacht werd.
+
+Jay en Charlotte namen vaak de leiding binnen het project, maar Tess en ik konden ook goed meedenken over het eindproduct. We hebben weinig discussies gehad en overlegden regelmatig op school. Hierdoor bleef de samenwerking prettig en konden we elkaar helpen bij problemen.
+
+Ik heb geleerd dat communicatie erg belangrijk is binnen een teamproject. Achteraf gezien had ik vaker actief kunnen meepraten en meer ideeën kunnen delen.
+
+---
+
+## Wat ik Heb Geleerd
+
+Als ik terugkijk op dit project heb ik enorm veel geleerd. Vooral backend development, databases, file uploads en het werken binnen een bestaande codebase waren erg leerzaam.
+
+Ik heb geleerd:
+
+* Hoe databases gekoppeld worden aan formulieren
+* Hoe file uploads werken met Multer
+* Hoe CSS Grid gebruikt wordt
+* Hoe je code compatibel maakt met bestaande projecten
+* Hoe je problemen stap voor stap oplost
+* Hoe belangrijk structuur en nette code zijn
+
+Ook heb ik geleerd om beter om te gaan met frustratie tijdens programmeren. Sommige problemen kostten uren of zelfs dagen om op te lossen, maar uiteindelijk lukte het vaak toch door door te blijven testen en analyseren.
+
+Daarnaast heeft dit project mij meer vertrouwen gegeven in mijn programmeervaardigheden. Ik begrijp mijn code nu beter en weet beter waarom bepaalde technieken gebruikt worden. Hierdoor voel ik mij beter voorbereid op mijn stage en toekomstige projecten.
+
+Mijn broer heeft het project uiteindelijk getest en vond het prototypewaardig. Hij ontdekte nog een bug waarbij het formulier automatisch submitte wanneer je op Enter drukte. Dit had ik eerder moeten testen, maar de functie voor favoriete games was pas laat toegevoegd waardoor ik hier weinig tijd meer voor had.
+
+Ondanks alle frustraties ben ik tevreden met mijn ontwikkeling tijdens dit project. Ik heb veel nieuwe technieken geleerd, ben beter geworden in backend development en heb meer inzicht gekregen in professioneel programmeren binnen een teamproject.
