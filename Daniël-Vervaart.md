@@ -77,7 +77,7 @@ Vooral de biografie heb ik flink verbeterd vergeleken met het eerste prototype v
 
 ## Problemen en Uitdagingen
 
-Tijdens het project liep ik tegen meerdere problemen aan. Het grootste probleem was mijn focus. Ik werkte vaak aan meerdere onderdelen tegelijk, waardoor alles een klein beetje vooruitging maar niets echt volledig afkwam. Achteraf gezien had ik beter eerst één onderdeel volledig kunnen afronden voordat ik aan iets nieuws begon.
+Tijdens het project liep ik tegen meerdere problemen aan. Het grootste probleem was mijn focus. Ik werkte vaak aan meerdere onderdelen tegelijk, waardoor alles een klein beetje vooruitging, maar niets echt volledig afkwam. Achteraf gezien had ik beter eerst een onderdeel volledig kunnen afronden voordat ik aan iets nieuws begon.
 
 Ook maakte ik nog veel beginnersfouten in mijn code. Sommige oplossingen waren niet geschikt voor een groot project of een professionele website. Een voorbeeld hiervan was mijn eerste manier van werken met gebruikersdata:
 
@@ -85,9 +85,9 @@ Ook maakte ik nog veel beginnersfouten in mijn code. Sommige oplossingen waren n
 userData = req.body
 ```
 
-Later leerde ik dat het beter was om alles individueel uit te schrijven en gestructureerder op te bouwen.
+Later leerde ik dat het beter was om alles individueel uit te schrijven en gestructureerder op te bouwen voor meer duidelijkheid en betere communicatie met de database.
 
-Een andere uitdaging was het koppelen van mijn eigen dashboard aan de bestaande matching website van het project. Mijn eerste poging was om simpelweg mijn CSS, JavaScript en EJS bestanden te kopiëren. Dit werkte totaal niet doordat classes conflicteerden en functies stopten met werken.
+Een andere uitdaging was het koppelen van mijn eigen dashboard aan de bestaande website van het project. Mijn eerste poging was om mijn CSS, JavaScript en EJS bestanden te kopiëren en te plakken, maar dit werkte totaal niet doordat classes conflicteerden en functies stopten met werken.
 
 Ik heb dit uiteindelijk opgelost door:
 
@@ -98,50 +98,50 @@ Ik heb dit uiteindelijk opgelost door:
 
 Daarnaast maakte ik soms fouten door onderdelen te verwijderen waarvan ik dacht dat ze niet meer nodig waren. Een voorbeeld hiervan was een class die nodig bleek te zijn voor het uploaden van afbeeldingen. Nadat ik deze verwijderde werkte de hele upload functie ineens niet meer.
 
-Ook de tags functionaliteit zorgde voor problemen. Eerst werd “playstyles” opgeslagen in de database terwijl de database “playstyle” verwachtte. Hierdoor moest ik later meerdere onderdelen aanpassen.
+Ook de tags functionaliteit zorgde voor problemen. Eerst werd “playstyles” opgeslagen in de database terwijl de database “playstyle” verwachtte. Hierdoor moest ik later meerdere onderdelen aanpassen en kregen sommige test-users een lange lijst met attributen in de database.
 
 Deze problemen heb ik opgelost door:
 
 * Mijn code beter te controleren
 * AI om uitleg te vragen
 * Bestaande code te vergelijken
-* Veel te testen en debuggen
+* Veel testen en debuggen
 
 ---
 
 ## Tags en Interactieve Functionaliteiten
 
-Een onderdeel waar ik erg trots op ben, zijn de tags. Hiervoor heb ik een apart JavaScript bestand gemaakt waarmee gebruikers tags konden toevoegen en verwijderen.
+Een onderdeel waar ik ook erg trots op ben, zijn de tags. Hiervoor heb ik een apart JavaScript bestand gemaakt waarmee gebruikers tags konden toevoegen en verwijderen.
 
 Wanneer een gebruiker een tag toevoegde:
 
 * Werd automatisch een nieuwe div aangemaakt
 * Kreeg deze een “tag-pill” layout
-* Verscheen een verwijderknop
+* Verscheen een verwijderknop (een x)
 
 Wanneer een tag verwijderd werd, kwam deze automatisch terug tussen de beschikbare opties.
 
 Deze functionaliteit werkte uiteindelijk volledig en gaf het dashboard veel meer interactie. Ook kon de gebruiker kiezen uit bestaande tags of zelf nieuwe toevoegen.
 
-Ik had graag nog een uitgebreider custom tag systeem willen maken waarbij gebruikers volledig eigen tags konden opslaan in de database met een nog professionelere vormgeving.
+Ik had graag nog een uitgebreider custom tag systeem willen maken waarbij gebruikers hun eigen tags konden maken en in de database konden opslaan met een nog professionelere vormgeving.
 
 ---
 
 ## Samenwerking binnen het Team
 
-Tijdens dit project heb ik ook veel geleerd over samenwerken binnen een team. In het begin vond ik dit lastig omdat ik niet in mijn eerste keuze van groep terechtkwam. Hierdoor was ik in het begin minder aanwezig in gesprekken.
+Tijdens dit project heb ik ook veel geleerd over samenwerken binnen een team met niemand die ik ken. In het begin vond ik dit lastig, omdat ik niet in mijn eerste keuze van groep terechtkwam. Hierdoor was ik in het begin minder aanwezig in gesprekken.
 
 Later heb ik mij hier beter op aangepast. Ik stelde vragen wanneer dat nodig was, hielp teamgenoten wanneer zij hulp nodig hadden en leverde het werk op dat van mij verwacht werd.
 
 Jay en Charlotte namen vaak de leiding binnen het project, maar Tess en ik konden ook goed meedenken over het eindproduct. We hebben weinig discussies gehad en overlegden regelmatig op school. Hierdoor bleef de samenwerking prettig en konden we elkaar helpen bij problemen.
 
-Ik heb geleerd dat communicatie erg belangrijk is binnen een teamproject. Achteraf gezien had ik vaker actief kunnen meepraten en meer ideeën kunnen delen.
+Ik heb geleerd dat communicatie erg belangrijk is binnen een teamproject. Achteraf gezien had ik misschien iets vaker actief kunnen meepraten en meer ideeën kunnen delen.
 
 ---
 
 ## Wat ik Heb Geleerd
 
-Als ik terugkijk op dit project heb ik enorm veel geleerd. Vooral backend development, databases, file uploads en het werken binnen een bestaande codebase waren erg leerzaam.
+Als ik terugkijk op dit project heb ik enorm veel geleerd. Vooral in backend, databases, file uploads en het werken met het delen van code op github.
 
 Ik heb geleerd:
 
