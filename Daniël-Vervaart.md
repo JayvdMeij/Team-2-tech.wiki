@@ -9,6 +9,7 @@ Voor mij was dit project erg leerzaam, omdat ik nog weinig ervaring had met back
 ---
 
 ## Ontwikkeling van het Dashboard
+<img width="805" height="409" alt="Screenshot 2026-06-04 at 10 12 55" src="https://github.com/user-attachments/assets/e7c8416c-fdf8-4340-9dcb-6102d31dbaa4" />
 
 Ik ben begonnen met het bouwen van het gebruikersprofiel. Eerst heb ik gewerkt aan een simpel inlogsysteem en daarna ben ik begonnen met het opslaan en aanpassen van gebruikersgegevens in de database. Tijdens dit proces merkte ik dat backend coderen lastiger was dan frontend. Bij frontend zie je vaak direct resultaat, terwijl backend veel testen, debuggen en controleren nodig heeft voordat iets goed werkt of je moet geluk hebben en dan werkt het in een keer.
 
