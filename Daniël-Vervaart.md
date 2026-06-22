@@ -74,6 +74,8 @@ Ook heb ik gewerkt aan:
 
 Vooral de biografie heb ik flink verbeterd vergeleken met het eerste prototype van het dashboard. Eerst leek deze erg standaard, maar later gaf ik deze een eigen box, een groter lettertype en een textarea waarmee gebruikers meer tekst konden schrijven en het invoerveld konden vergroten. Hierdoor voelde het al veel professioneler aan.
 
+<img width="872" height="499" alt="Screenshot 2026-03-31 at 12 55 48" src="https://github.com/user-attachments/assets/5d2e5ad0-c60e-47d8-81d9-0c721e54003f" />
+
 ---
 
 ## Problemen en Uitdagingen
